@@ -1,0 +1,20 @@
+@use "abstracts" as *;
+
+.toggle {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: space(8);
+  height: 36px;
+  padding: 0 space(10) 0 space(12);
+  border: 1px solid color("border");
+  border-radius: radius(9);
+  background: color("surface");
+}
+
+.label {
+  font-size: font-size(12);
+  font-weight: font-weight("semibold");
+  color: color("text-body");
+  white-space: nowrap;
+}

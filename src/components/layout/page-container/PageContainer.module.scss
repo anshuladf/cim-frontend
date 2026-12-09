@@ -1,0 +1,11 @@
+@use "abstracts" as *;
+
+// Main content area of a platform page. Tune spacing per page with
+// --page-padding; set --page-width for fixed-width canvases.
+.pageContainer {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  width: var(--page-width, auto);
+  padding: var(--page-padding, #{space(32) space(64) space(40)});
+}

@@ -1,0 +1,39 @@
+@use "abstracts" as *;
+
+.option {
+  display: flex;
+  align-items: center;
+  gap: space(10);
+  height: 40px;
+  padding: 0 space(10);
+  border: none;
+  border-radius: radius(8);
+  background: transparent;
+  font-family: inherit;
+  font-size: font-size("13-5");
+  text-align: left;
+  color: color("text");
+  cursor: pointer;
+
+  &[aria-selected="true"] {
+    background: color("primary-subtle");
+    color: color("primary-deep");
+    font-weight: font-weight("semibold");
+  }
+}
+
+.checkbox {
+  @include flex-center;
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  border: 1px solid color("border-control");
+  border-radius: radius(5);
+  background: color("surface");
+  color: color("text-inverse");
+
+  [aria-selected="true"] > & {
+    border-color: color("primary");
+    background: color("primary");
+  }
+}

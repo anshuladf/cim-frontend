@@ -1,0 +1,154 @@
+@use "abstracts" as *;
+
+.bar {
+  display: flex;
+  flex-shrink: 0;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: space(10) space(20);
+  padding: space(10) space(40);
+  border-bottom: 1px solid color("border");
+  background: color("surface");
+}
+
+.brands {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: space(8);
+}
+
+// Brand colour arrives as --brand / --brand-tint.
+.brandChip {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: space(7);
+  height: 34px;
+  padding: 0 space(8) 0 space(4);
+  border: 2px solid var(--brand);
+  border-radius: radius(9);
+  background: color("surface");
+  font-family: inherit;
+  font-size: font-size("12-5");
+  font-weight: font-weight("semibold");
+  color: color("text");
+  white-space: nowrap;
+  cursor: pointer;
+
+  &[aria-pressed="false"] {
+    border: 2px dashed color("border-dashed");
+    color: color("text-placeholder");
+  }
+}
+
+.brandCode {
+  @include flex-center;
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  border-radius: radius(6);
+  background: var(--brand-tint);
+  font-size: font-size("9-5");
+  font-weight: font-weight("bold");
+  color: color("text-strong");
+
+  [aria-pressed="false"] > & {
+    background: color("divider-faint");
+    color: color("text-placeholder");
+  }
+}
+
+.brandName {
+  @include truncate;
+  min-width: 0;
+}
+
+.eye {
+  flex-shrink: 0;
+  color: color("text-placeholder");
+}
+
+.addBrand {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: space(6);
+  height: 34px;
+  padding: 0 space(12);
+  border: 1px dashed color("primary-border");
+  border-radius: radius(9);
+  background: color("primary-subtle");
+  font-family: inherit;
+  font-size: font-size("12-5");
+  font-weight: font-weight("semibold");
+  color: color("primary-deep");
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.scope {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: space(8);
+}
+
+.sponsor {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: space(6);
+  height: 34px;
+  padding: 0 30px 0 11px;
+  border: 1px solid color("primary-border");
+  border-radius: radius(9);
+  background: color("highlight-bg");
+  font-size: font-size(12);
+  color: color("text-secondary");
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.sponsorSelect {
+  margin: 0;
+  padding: 0;
+  border: none;
+  background: transparent;
+  font-family: inherit;
+  font-size: font-size("12-5");
+  font-weight: font-weight("bold");
+  color: color("primary-deep");
+  cursor: pointer;
+  appearance: none;
+  outline-offset: 2px;
+}
+
+.sponsorChevron {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  color: color("primary-deep");
+  pointer-events: none;
+}
+
+// Placeholder control (date range picker not built yet). 34px + border.
+.pill {
+  display: flex;
+  align-items: center;
+  gap: space(7);
+  height: 36px;
+  padding: 0 11px;
+  border: 1px solid color("border");
+  border-radius: radius(9);
+  background: color("surface");
+  font-size: font-size("12-5");
+  color: color("text");
+  white-space: nowrap;
+  cursor: pointer;
+
+  svg {
+    color: color("text-muted");
+  }
+}

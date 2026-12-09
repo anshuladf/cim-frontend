@@ -1,0 +1,627 @@
+@use "abstracts" as *;
+
+// Layout for the dashboard's section bodies. Brand colours arrive as
+// --brand / --brand-tint (see brandColorVars); widths that encode data are
+// set inline as percentages.
+
+// ---------------------------------------------------------------- shared bits
+
+.scoreGrid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: space(14);
+}
+
+.legendRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: space(16);
+}
+
+.legendRowWrap {
+  flex-wrap: wrap;
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: space(16);
+}
+
+.legendItem,
+.legendButton {
+  display: flex;
+  align-items: center;
+  gap: space(7);
+  font-size: font-size("12-5");
+  color: color("text");
+}
+
+.legendButton {
+  padding: 0;
+  border: none;
+  background: transparent;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.legendDot {
+  width: 9px;
+  height: 9px;
+  border-radius: 5px;
+  background: var(--brand);
+}
+
+.legendLine {
+  font-weight: font-weight("semibold");
+  color: color("positive-text");
+
+  &::before {
+    content: "";
+    width: 18px;
+    height: 3px;
+    border-radius: 2px;
+    background: color("positive");
+  }
+}
+
+.partialKey {
+  display: flex;
+  align-items: center;
+  gap: space(6);
+  font-size: font-size(11);
+  color: color("text-muted");
+}
+
+.partialSwatch {
+  width: 14px;
+  height: 8px;
+  border-radius: 2px;
+  background: color("text-strong");
+  opacity: 0.07;
+}
+
+.youBadge {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  height: 17px;
+  padding: 0 5px;
+  border-radius: radius(4);
+  background: color("primary");
+  font-size: font-size(9);
+  font-weight: font-weight("bold");
+  letter-spacing: 0.04em;
+  color: color("text-inverse");
+}
+
+.tableHead {
+  font-size: font-size("10-5");
+  font-weight: font-weight("bold");
+  letter-spacing: letter-spacing("wider");
+  text-transform: uppercase;
+  color: color("text-muted");
+}
+
+.center {
+  text-align: center;
+}
+
+// ---------------------------------------------------------------- boosted
+
+.boostTable {
+  display: flex;
+  flex-direction: column;
+  gap: space(4);
+}
+
+.boostGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: space(18);
+}
+
+.boostHead {
+  padding: 0 space(12) space(6);
+}
+
+.boostRow {
+  align-items: center;
+  padding: space(8) space(12);
+  border-radius: radius(10);
+}
+
+.boostRowPrimary {
+  background: color("highlight-bg");
+}
+
+.boostBrand {
+  display: flex;
+  align-items: center;
+  gap: space(9);
+  min-width: 0;
+}
+
+.boostName {
+  @include truncate;
+  font-size: font-size("13-5");
+  font-weight: font-weight("semibold");
+  color: color("text-strong");
+}
+
+.boostBarCell {
+  display: flex;
+  flex-direction: column;
+  gap: space(5);
+}
+
+.boostLabels {
+  display: flex;
+  justify-content: space-between;
+  gap: space(12);
+  font-size: font-size(12);
+}
+
+.boostLabel {
+  font-weight: font-weight("bold");
+  color: color("text-strong");
+}
+
+.organicLabel {
+  font-weight: font-weight("semibold");
+  color: color("text-secondary");
+}
+
+.boostBar {
+  display: flex;
+  height: 12px;
+  overflow: hidden;
+  border-radius: 6px;
+}
+
+// The divider sits outside the share width (the width is the data value).
+.boostFill {
+  box-sizing: content-box;
+  height: 100%;
+  border-right: 2px solid color("surface");
+  background: var(--brand);
+}
+
+.boostRest {
+  flex-grow: 1;
+  height: 100%;
+  background: var(--brand-faint);
+}
+
+.erValue {
+  font-size: font-size(14);
+  font-weight: font-weight("bold");
+  text-align: center;
+  color: color("text-strong");
+}
+
+.erPositive {
+  color: color("positive-text");
+}
+
+// ---------------------------------------------------------------- mix
+
+.blocked {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: space(8);
+  // 160px content + padding + border.
+  min-height: 210px;
+  padding: space(24);
+  border: 1px dashed color("border-dashed");
+  border-radius: radius(12);
+  background: color("bg-page");
+  text-align: center;
+}
+
+.blockedTitle {
+  font-size: font-size(14);
+  font-weight: font-weight("semibold");
+  color: color("text");
+}
+
+.blockedText {
+  max-width: 440px;
+  font-size: font-size("12-5");
+  line-height: 1.5;
+  color: color("text-muted");
+}
+
+.blockedAction {
+  height: 32px;
+  padding: 0 space(12);
+  border: none;
+  border-radius: radius(8);
+  background: color("primary");
+  font-family: inherit;
+  font-size: font-size("12-5");
+  font-weight: font-weight("semibold");
+  color: color("text-inverse");
+  cursor: pointer;
+}
+
+// ---------------------------------------------------------------- shared creators
+
+.sharedGrid {
+  display: grid;
+  grid-template-columns: 1.45fr 1fr;
+  align-items: stretch;
+  gap: space(28);
+}
+
+.bubbleArea {
+  position: relative;
+  // 380px + border.
+  height: 382px;
+  overflow: hidden;
+  border: 1px solid #f0f3f8;
+  border-radius: radius(12);
+  background: #fcfdff;
+}
+
+// Size and corner offset from the centre come from --size / --x / --y (data).
+.bubble {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1px;
+  width: calc(var(--size) + 2px);
+  height: calc(var(--size) + 2px);
+  margin: var(--y) 0 0 var(--x);
+  padding: 0;
+  border: 1.5px solid var(--brand);
+  border-radius: 50%;
+  background: var(--brand-bubble);
+  font: inherit;
+  color: inherit;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+
+  // Opens the Influencers tab filtered to this brand.
+  &:hover {
+    z-index: calc(#{z("raised")} + 1);
+    transform: scale(1.04);
+    box-shadow: 0 4px 12px rgba(17, 24, 39, 0.12);
+  }
+
+  &:focus-visible {
+    z-index: calc(#{z("raised")} + 1);
+    outline: 2px solid var(--brand);
+    outline-offset: 2px;
+  }
+
+  @include reduced-motion {
+    transition: none;
+  }
+}
+
+.bubbleFocus {
+  z-index: z("raised");
+  width: calc(var(--size) + 4px);
+  height: calc(var(--size) + 4px);
+  border-width: 2px;
+}
+
+.bubbleCode {
+  font-size: font-size("11-5");
+  font-weight: font-weight("bold");
+  color: color("text-strong");
+
+  .bubbleFocus & {
+    font-size: font-size(13);
+  }
+}
+
+.bubbleValue {
+  font-size: font-size("10-5");
+  color: color("text-secondary");
+
+  .bubbleFocus & {
+    font-size: font-size(11);
+  }
+}
+
+// Marker where a brand's circle meets the focus circle; opens the creators the two share.
+// Centred on --x / --y (offset from the chart centre).
+.intersection {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: calc(#{z("raised")} + 2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  margin: calc(var(--y) - 12px) 0 0 calc(var(--x) - 12px);
+  padding: 0;
+  border: 1.5px solid var(--brand);
+  border-radius: 50%;
+  background: color("surface");
+  box-shadow: 0 1px 4px rgba(17, 24, 39, 0.16);
+  color: var(--brand);
+  cursor: pointer;
+  transition: transform 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+
+  &:hover {
+    transform: scale(1.15);
+    background: var(--brand);
+    color: color("surface");
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--brand);
+    outline-offset: 2px;
+  }
+
+  @include reduced-motion {
+    transition: none;
+  }
+}
+
+.bubbleNote {
+  position: absolute;
+  bottom: 10px;
+  left: 12px;
+  font-size: font-size("10-5");
+  color: color("text-placeholder");
+}
+
+.sharedPanel {
+  display: flex;
+  flex-direction: column;
+  gap: space(14);
+}
+
+.seenFrom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: space(12);
+}
+
+.muted {
+  font-size: font-size("12-5");
+  color: color("text-secondary");
+}
+
+.focusOptions {
+  display: flex;
+  align-items: center;
+  gap: space(4);
+}
+
+.focusOption {
+  height: control-height("sm");
+  min-width: 34px;
+  padding: 0 space(8);
+  border: 1px solid color("border");
+  border-radius: radius(7);
+  background: color("surface");
+  font-family: inherit;
+  font-size: font-size(11);
+  font-weight: font-weight("bold");
+  color: color("text-muted");
+  cursor: pointer;
+
+  &[aria-pressed="true"] {
+    border: 2px solid var(--brand);
+    background: var(--brand-bubble);
+    color: color("text-strong");
+  }
+}
+
+.worksWith {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: space(12);
+  padding-bottom: space(12);
+  border-bottom: 1px solid color("border-subtle");
+}
+
+.worksWithValue {
+  font-size: font-size(20);
+  font-weight: font-weight("bold");
+  letter-spacing: letter-spacing("tight");
+  color: color("text-strong");
+}
+
+.overlapRows {
+  display: flex;
+  flex-direction: column;
+  gap: space(10);
+}
+
+// Same box whether or not the row is a link, so rows line up either way.
+.overlapRow {
+  display: flex;
+  align-items: center;
+  gap: space(10);
+  width: 100%;
+  margin: -3px -6px;
+  padding: 3px 6px;
+  box-sizing: content-box;
+  border: none;
+  border-radius: radius(6);
+  background: transparent;
+  font: inherit;
+  color: inherit;
+  text-align: left;
+}
+
+// Row of a brand whose circle touches the focus circle: opens the creators the two share.
+.overlapRowLink {
+  &:hover {
+    background: color("surface-sunken");
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--brand);
+    outline-offset: 0;
+  }
+}
+
+.overlapName {
+  @include truncate;
+  flex-grow: 1;
+  min-width: 0;
+  font-size: font-size("12-5");
+  color: color("text");
+}
+
+.overlapTrack {
+  flex-grow: 1;
+  max-width: 120px;
+  height: 6px;
+  overflow: hidden;
+  border-radius: 3px;
+  background: color("border-subtle");
+}
+
+.overlapFill {
+  display: block;
+  height: 100%;
+  border-radius: 3px;
+  background: var(--brand);
+}
+
+.overlapValue {
+  width: 44px;
+  font-size: font-size("12-5");
+  font-weight: font-weight("semibold");
+  text-align: right;
+  color: color("text-strong");
+}
+
+.exclusive {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: space(12);
+  margin-top: space(6);
+  padding: space(12) space(14);
+  border-radius: radius(10);
+  background: color("surface-muted");
+}
+
+.exclusiveValue {
+  font-size: font-size(15);
+  font-weight: font-weight("bold");
+  color: color("text-strong");
+}
+
+// ---------------------------------------------------------------- hashtags
+
+.tagTable {
+  display: flex;
+  flex-direction: column;
+}
+
+.tagGrid {
+  display: grid;
+  grid-template-columns: 40px repeat(4, minmax(0, 1fr));
+  gap: space(16);
+}
+
+.tagHead {
+  padding: 0 space(10) space(8);
+  border-bottom: 1px solid color("border-subtle");
+}
+
+.tagRow {
+  align-items: center;
+  padding: space(10);
+  border-bottom: 1px solid color("divider-faint");
+}
+
+.tagRank {
+  font-size: font-size("12-5");
+  color: color("text-muted");
+}
+
+.tagName {
+  font-size: font-size(14);
+  font-weight: font-weight("bold");
+  color: color("primary");
+}
+
+.tagPosts {
+  font-size: font-size("13-5");
+  font-weight: font-weight("bold");
+  text-align: center;
+  color: color("text-strong");
+}
+
+.tagEr {
+  font-size: font-size(13);
+  font-weight: font-weight("semibold");
+  text-align: center;
+  color: color("text-body");
+}
+
+.tagUsers {
+  display: flex;
+  align-items: center;
+  gap: space(10);
+  min-width: 0;
+}
+
+.userStack {
+  display: flex;
+  align-items: center;
+  padding-left: 2px;
+}
+
+// Circle colours (brand + readable ink) arrive as --brand / --ink.
+.user {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border: 2px solid color("surface");
+  border-radius: 14px;
+  background: var(--brand);
+  box-shadow: 0 1px 3px rgba(17, 24, 39, 0.18);
+  font-size: font-size(10);
+  font-weight: font-weight("bold");
+  letter-spacing: 0.02em;
+  color: var(--ink);
+
+  & + & {
+    margin-left: -4px;
+  }
+}
+
+.usedLabel {
+  font-size: font-size(12);
+  color: color("text-secondary");
+  white-space: nowrap;
+}
+
+.missing {
+  display: inline-flex;
+  align-items: center;
+  height: 20px;
+  padding: 0 7px;
+  border-radius: 10px;
+  background: color("warning-bg");
+  font-size: font-size("10-5");
+  font-weight: font-weight("semibold");
+  color: color("warning-text");
+  white-space: nowrap;
+}

@@ -1,0 +1,30 @@
+@use "abstracts" as *;
+
+.input {
+  width: 100%;
+  height: control-height("lg");
+  padding: 0 space(14);
+  border: 1px solid color("border");
+  border-radius: radius(10);
+  background: color("surface");
+  font-family: inherit;
+  font-size: font-size(14);
+  color: color("text-strong");
+
+  &[aria-invalid="true"] {
+    @include invalid-ring;
+  }
+}
+
+// Borderless input that sits inside another bordered container (chip inputs, search boxes).
+// Callers size it with --input-min-width (default 0, so it can shrink in a flex row).
+.bare {
+  flex-grow: 1;
+  min-width: var(--input-min-width, 0);
+  padding: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-family: inherit;
+  color: color("text-strong");
+}

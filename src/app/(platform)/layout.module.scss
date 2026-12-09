@@ -1,0 +1,14 @@
+@use "abstracts" as *;
+
+.shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  color: color("text-strong");
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}

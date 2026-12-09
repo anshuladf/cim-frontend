@@ -1,0 +1,74 @@
+@use "abstracts" as *;
+
+.label {
+  font-family: inherit;
+  font-size: font-size(11);
+  font-weight: font-weight("bold");
+  fill: color("text-strong");
+}
+
+.primaryLabel {
+  font-family: inherit;
+  font-size: font-size("10-5");
+  font-weight: font-weight("bold");
+  fill: color("primary-deep");
+}
+
+.rank {
+  font-family: inherit;
+  font-size: font-size(24);
+  font-weight: font-weight("heavy");
+  fill: #9aa4c7;
+}
+
+.rankFirst {
+  font-family: inherit;
+  font-size: font-size(30);
+  font-weight: font-weight("heavy");
+  fill: #b87f00;
+}
+
+// Steps rise in from the floor; the winner first, then outwards.
+.rise {
+  transform-box: view-box;
+  transform-origin: 0 300px;
+  animation: rise 0.8s cubic-bezier(0.2, 0.9, 0.3, 1.15) both;
+}
+
+.twinkle {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: twinkle 2.4s ease-in-out infinite;
+}
+
+@include reduced-motion {
+  .rise,
+  .twinkle {
+    animation: none;
+  }
+}
+
+@keyframes rise {
+  from {
+    transform: scaleY(0);
+    opacity: 0;
+  }
+
+  to {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
+
+@keyframes twinkle {
+  0%,
+  100% {
+    transform: scale(0.4);
+    opacity: 0.2;
+  }
+
+  50% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}

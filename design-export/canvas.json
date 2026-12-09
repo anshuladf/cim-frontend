@@ -1,0 +1,224 @@
+{
+  "artboards": [
+    {
+      "file": "Main.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 1450,
+      "h": 1127,
+      "title": "Landing — empty state (State A)"
+    },
+    {
+      "file": "Landing-Workspace.dc.html",
+      "x": 1520,
+      "y": 0,
+      "w": 1445,
+      "h": 1127,
+      "title": "Landing — workspaces (State B)"
+    },
+    {
+      "file": "Main-Blue-Nav.dc.html",
+      "x": 3040,
+      "y": 0,
+      "w": 1440,
+      "h": 1120,
+      "title": "Landing — blue navigation"
+    },
+    {
+      "file": "Modal-Empty.dc.html",
+      "x": 0,
+      "y": 1500,
+      "w": 1000,
+      "h": 980,
+      "title": "Modal — empty form"
+    },
+    {
+      "file": "Modal-Brands.dc.html",
+      "x": 1080,
+      "y": 1500,
+      "w": 1000,
+      "h": 1180,
+      "title": "Modal — brand cards"
+    },
+    {
+      "file": "Modal-Validation.dc.html",
+      "x": 2160,
+      "y": 1500,
+      "w": 1000,
+      "h": 860,
+      "title": "Modal — validation"
+    },
+    {
+      "file": "Modal-Max.dc.html",
+      "x": 3240,
+      "y": 1500,
+      "w": 1000,
+      "h": 940,
+      "title": "Modal — 5 of 5 brands"
+    },
+    {
+      "file": "Modal-Creating.dc.html",
+      "x": 4320,
+      "y": 1500,
+      "w": 1000,
+      "h": 652,
+      "title": "Modal — creating"
+    },
+    {
+      "file": "Mobile-Landing.dc.html",
+      "x": 0,
+      "y": 2880,
+      "w": 394,
+      "h": 1197,
+      "title": "Mobile — landing"
+    },
+    {
+      "file": "Mobile-Modal.dc.html",
+      "x": 470,
+      "y": 2880,
+      "w": 390,
+      "h": 858,
+      "title": "Mobile — full-screen sheet"
+    },
+    {
+      "file": "Tablet-Modal.dc.html",
+      "x": 940,
+      "y": 2880,
+      "w": 768,
+      "h": 1040,
+      "title": "Tablet — modal"
+    },
+    {
+      "file": "Components.dc.html",
+      "x": 1788,
+      "y": 2880,
+      "w": 1372,
+      "h": 1480,
+      "title": "Components & tokens"
+    },
+    {
+      "file": "Prototype.dc.html",
+      "x": 0,
+      "y": 4640,
+      "w": 1441,
+      "h": 1121,
+      "title": "Interactive flow",
+      "is_interactive": true
+    },
+    {
+      "file": "Dashboard.dc.html",
+      "x": 0,
+      "y": 6080,
+      "w": 1441,
+      "h": 4888,
+      "title": "Dashboard — composed view",
+      "is_interactive": true
+    },
+    {
+      "file": "Dashboard-Single.dc.html",
+      "x": 1520,
+      "y": 6080,
+      "w": 1440,
+      "h": 1720,
+      "title": "Dashboard — single brand"
+    },
+    {
+      "file": "Dashboard-States.dc.html",
+      "x": 3040,
+      "y": 6080,
+      "w": 1440,
+      "h": 1480,
+      "title": "Dashboard — data states"
+    },
+    {
+      "file": "Dashboard-Tablet.dc.html",
+      "x": 4560,
+      "y": 6080,
+      "w": 834,
+      "h": 1760,
+      "title": "Dashboard — tablet"
+    },
+    {
+      "file": "Dashboard-Mobile.dc.html",
+      "x": 5474,
+      "y": 6080,
+      "w": 390,
+      "h": 1880,
+      "title": "Dashboard — mobile"
+    }
+  ],
+  "annotations": [
+    {
+      "id": "n-dash",
+      "x": 5960,
+      "y": 6080,
+      "w": 340,
+      "text": "Sample data is five beauty brands across Instagram, YouTube and Facebook. Brand colours come from CIM setup, and every brand also carries initials so colour is never the only signal.",
+      "fill": "blue"
+    },
+    {
+      "id": "n-proto",
+      "x": 1560,
+      "y": 4640,
+      "w": 340,
+      "text": "Press Play on this artboard to run the flow: CTA to modal, add and configure brands, validation, creating, then the card on the landing page.",
+      "fill": "teal"
+    },
+    {
+      "id": "n-rules",
+      "x": 4620,
+      "y": 0,
+      "w": 340,
+      "text": "Product rules held throughout: minimum 1 brand, maximum 5, a single-brand CIM is valid, and setup never says \"competitors\". Phase 1 ends at the created card — no dashboard.",
+      "fill": "purple"
+    },
+    {
+      "id": "t-dash",
+      "x": 0,
+      "y": 5800,
+      "w": 240,
+      "maxW": 5864,
+      "text": "Phase 2 — CIM Dashboard",
+      "kind": "title1"
+    },
+    {
+      "id": "t-landing",
+      "x": 0,
+      "y": -280,
+      "w": 240,
+      "maxW": 4480,
+      "text": "Landing states",
+      "kind": "title1"
+    },
+    {
+      "id": "t-modal",
+      "x": 0,
+      "y": 1200,
+      "w": 240,
+      "maxW": 4820,
+      "text": "Create CIM modal",
+      "kind": "title1"
+    },
+    {
+      "id": "t-proto",
+      "x": 0,
+      "y": 4360,
+      "w": 240,
+      "maxW": 1440,
+      "text": "Interactive prototype",
+      "kind": "title1"
+    },
+    {
+      "id": "t-responsive",
+      "x": 0,
+      "y": 2600,
+      "w": 240,
+      "maxW": 3148,
+      "text": "Responsive & components",
+      "kind": "title1"
+    }
+  ],
+  "launch": {
+    "view": "canvas"
+  }
+}

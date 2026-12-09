@@ -1,0 +1,42 @@
+@use "abstracts" as *;
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: space(7);
+}
+
+.label {
+  font-size: font-size(13);
+  font-weight: font-weight("semibold");
+  color: color("text");
+}
+
+.labelSm {
+  font-size: font-size("12-5");
+}
+
+.required {
+  color: color("danger");
+}
+
+.help {
+  font-size: font-size(12);
+  line-height: line-height("normal");
+  color: color("text-muted");
+}
+
+.error {
+  display: flex;
+  align-items: center;
+  gap: space(6);
+  font-size: font-size(12);
+  color: color("danger-text");
+}
+
+// Form-level summary ("2 fields need attention").
+.summary {
+  gap: space(6);
+  font-size: font-size("12-5");
+  font-weight: font-weight("semibold");
+}

@@ -1,0 +1,140 @@
+@use "abstracts" as *;
+
+.header {
+  flex-shrink: 0;
+  padding: space(14) space(40) 0;
+  border-bottom: 1px solid color("border");
+  background: color("surface");
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: space(24);
+}
+
+.identity {
+  display: flex;
+  align-items: center;
+  gap: space(12);
+  min-width: 0;
+}
+
+.squareButton {
+  @include flex-center;
+  flex-shrink: 0;
+  padding: 0;
+  border: 1px solid color("border");
+  border-radius: radius(9);
+  background: color("surface");
+  color: color("text-secondary");
+  cursor: pointer;
+
+  &:hover {
+    color: color("text-secondary");
+  }
+}
+
+.back {
+  width: 34px;
+  height: 34px;
+}
+
+.more {
+  width: 36px;
+  height: 36px;
+}
+
+.headings {
+  display: flex;
+  flex-direction: column;
+  gap: space(3);
+  min-width: 0;
+}
+
+.titleRow {
+  display: flex;
+  align-items: center;
+  gap: space(10);
+}
+
+.title {
+  margin: 0;
+  font-size: font-size(18);
+  font-weight: font-weight("bold");
+  letter-spacing: letter-spacing("tight");
+  color: color("text-strong");
+}
+
+.updated {
+  display: flex;
+  align-items: center;
+  height: 23px;
+  padding: 0 space(8);
+  border: 1px solid color("border");
+  border-radius: radius(6);
+  background: color("primary-faint");
+  font-size: font-size(11);
+  color: color("text-muted");
+  white-space: nowrap;
+}
+
+.subtitle {
+  font-size: font-size(12);
+  color: color("text-muted");
+}
+
+.tools {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: space(8);
+}
+
+.percent {
+  display: flex;
+  align-items: center;
+  gap: space(9);
+  margin-right: space(6);
+}
+
+.percentLabel {
+  font-size: font-size("12-5");
+  font-weight: font-weight("semibold");
+  color: color("text");
+  white-space: nowrap;
+}
+
+.tabs {
+  display: flex;
+  align-items: center;
+  gap: space(2);
+  margin-top: space(12);
+}
+
+.tab {
+  display: flex;
+  align-items: center;
+  height: 40px;
+  padding: 0 space(12);
+  border: none;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  font-family: inherit;
+  font-size: font-size("13-5");
+  font-weight: font-weight("regular");
+  color: color("text-muted");
+  cursor: pointer;
+
+  &[data-state="active"] {
+    border-bottom-color: color("primary");
+    font-weight: font-weight("semibold");
+    color: color("primary-deep");
+  }
+}
+
+// Non-interactive placeholder tab. Its 40px box plus border sets the row height.
+.placeholderTab {
+  height: 42px;
+}

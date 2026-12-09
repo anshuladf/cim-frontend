@@ -1,0 +1,77 @@
+@use "abstracts" as *;
+
+.group {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: space(12);
+}
+
+.option {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: space(8);
+  padding: space(14);
+  border: 1px solid color("border");
+  border-radius: radius(12);
+  background: color("surface");
+  font-family: inherit;
+  text-align: left;
+  cursor: pointer;
+
+  &[aria-checked="true"] {
+    border: 2px solid color("primary");
+    background: color("bg-page");
+  }
+}
+
+.invalid:not([aria-checked="true"]) {
+  border-color: color("danger");
+}
+
+.head {
+  display: flex;
+  align-items: center;
+  gap: space(8);
+  width: 100%;
+}
+
+.radio {
+  @include flex-center;
+  flex-shrink: 0;
+  // 16px content + borders (1.5px renders as 1px at 1× density).
+  width: 18px;
+  height: 18px;
+  border: 1.5px solid color("border-control");
+  border-radius: radius(8);
+  background: color("surface");
+
+  [aria-checked="true"] & {
+    border: 1px solid color("primary");
+    background: color("primary");
+  }
+}
+
+.radioDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 4px;
+  background: color("surface");
+}
+
+.title {
+  font-size: font-size("13-5");
+  font-weight: font-weight("semibold");
+  color: color("text-strong");
+
+  [aria-checked="true"] & {
+    color: color("primary-deep");
+  }
+}
+
+.note {
+  font-size: font-size(12);
+  line-height: 1.5;
+  text-align: left;
+  color: color("text-muted");
+}

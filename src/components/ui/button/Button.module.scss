@@ -1,0 +1,132 @@
+@use "abstracts" as *;
+
+// Feature modules can tune a button without fighting stylesheet order by
+// setting these custom properties on their own class:
+//   --button-px      horizontal padding
+//   --button-weight  font weight
+//   --button-color   text colour (outline/ghost)
+.button {
+  display: flex;
+  align-items: center;
+  gap: var(--button-gap);
+  height: var(--button-height);
+  padding: 0 var(--button-px, var(--button-px-default));
+  border: none;
+  border-radius: var(--button-radius);
+  font-family: inherit;
+  font-size: var(--button-font-size);
+  font-weight: var(--button-weight, #{font-weight("semibold")});
+  cursor: pointer;
+}
+
+// ---- sizes
+.xs {
+  --button-height: #{control-height("xs")};
+  --button-px-default: #{space(9)};
+  --button-radius: #{radius(6)};
+  --button-font-size: #{font-size(11)};
+  --button-gap: #{space(5)};
+}
+
+.sm {
+  --button-height: 30px;
+  --button-px-default: #{space(10)};
+  --button-radius: #{radius(7)};
+  --button-font-size: #{font-size("12-5")};
+  --button-gap: #{space(6)};
+}
+
+.chip {
+  --button-height: #{control-height("sm")};
+  --button-px-default: #{space(10)};
+  --button-radius: #{radius(7)};
+  --button-font-size: #{font-size("12-5")};
+  --button-gap: #{space(6)};
+}
+
+.lg {
+  --button-height: #{control-height("lg")};
+  --button-px-default: #{space(20)};
+  --button-radius: #{radius(10)};
+  --button-font-size: #{font-size(14)};
+  --button-gap: #{space(8)};
+}
+
+.xl {
+  --button-height: #{control-height("xl")};
+  --button-px-default: #{space(26)};
+  --button-radius: #{radius(12)};
+  --button-font-size: #{font-size(15)};
+  --button-gap: #{space(10)};
+}
+
+// ---- variants
+.primary {
+  background: color("primary");
+  color: color("text-inverse");
+  box-shadow: shadow("button");
+
+  &.xl {
+    box-shadow: shadow("cta");
+  }
+}
+
+.soft {
+  border: 1px solid color("primary-border");
+  background: color("primary-subtle");
+  color: color("primary-deep");
+}
+
+.outline {
+  border: 1px solid color("border");
+  background: color("surface");
+  color: var(--button-color, #{color("text")});
+}
+
+.ghost {
+  background: transparent;
+  color: var(--button-color, #{color("text-muted")});
+  font-weight: var(--button-weight, #{font-weight("medium")});
+}
+
+// ---- states
+// `inactive` looks disabled but stays focusable/clickable (aria-disabled),
+// for actions that explain themselves when pressed.
+.disabled,
+.inactive {
+  border: 1px solid color("border");
+  background: color("surface-disabled");
+  color: color("text-placeholder");
+  box-shadow: none;
+  cursor: not-allowed;
+
+  &.outline {
+    background: color("surface");
+  }
+
+  &.ghost {
+    border: none;
+    background: transparent;
+  }
+}
+
+.loading {
+  background: color("primary-strong");
+  box-shadow: none;
+  cursor: progress;
+  --button-gap: #{space(9)};
+}
+
+.spinner {
+  animation: spin 0.8s linear infinite;
+
+  @include reduced-motion {
+    animation: none;
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

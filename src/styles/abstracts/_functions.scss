@@ -1,0 +1,63 @@
+@use "sass:map";
+@use "sass:string";
+@use "variables" as v;
+@use "../themes/colors" as c;
+
+// Token accessors. Each returns a var(--…) reference so values stay themeable
+// at runtime, and errors at compile time when a token doesn't exist.
+
+@function _check($map, $key, $kind) {
+  @if not map.has-key($map, $key) {
+    @error "Unknown #{$kind} token `#{$key}`. Available: #{map.keys($map)}";
+  }
+  @return $key;
+}
+
+@function color($name) {
+  @return var(--color-#{_check(c.$colors, $name, "color")});
+}
+
+@function space($step) {
+  @return var(--space-#{_check(v.$spacing, "#{$step}", "spacing")});
+}
+
+@function font-size($step) {
+  $key: "#{$step}";
+  @if map.has-key(v.$font-size-aliases, $key) {
+    @return var(--text-#{$key});
+  }
+  @return var(--font-size-#{_check(v.$font-sizes, $key, "font-size")});
+}
+
+@function font-weight($name) {
+  @return var(--font-weight-#{_check(v.$font-weights, $name, "font-weight")});
+}
+
+@function line-height($name) {
+  @return var(--line-height-#{_check(v.$line-heights, $name, "line-height")});
+}
+
+@function letter-spacing($name) {
+  @return var(--letter-spacing-#{_check(v.$letter-spacings, $name, "letter-spacing")});
+}
+
+@function radius($step) {
+  @return var(--radius-#{_check(v.$radii, "#{$step}", "radius")});
+}
+
+@function shadow($name) {
+  @return var(--shadow-#{_check(v.$shadows, $name, "shadow")});
+}
+
+@function z($layer) {
+  @return var(--z-#{_check(v.$z-index, $layer, "z-index")});
+}
+
+@function control-height($size) {
+  @return var(--control-height-#{_check(v.$control-heights, $size, "control-height")});
+}
+
+// Compile-time breakpoint value (media queries can't use custom properties).
+@function breakpoint($name) {
+  @return map.get(v.$breakpoints, _check(v.$breakpoints, $name, "breakpoint"));
+}

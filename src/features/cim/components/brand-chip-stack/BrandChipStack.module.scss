@@ -1,0 +1,39 @@
+@use "abstracts" as *;
+
+.stack {
+  display: flex;
+  align-items: center;
+}
+
+// Each chip's ring colour is the brand's chart colour (data), via --chip-color.
+.chip {
+  @include flex-center;
+  width: 32px;
+  height: 32px;
+  border: 1.5px solid var(--chip-color);
+  border-radius: radius(8);
+  background: color("surface");
+  box-shadow: shadow("ring-surface");
+  font-size: font-size("10-5");
+  font-weight: font-weight("bold");
+  color: color("text-strong");
+
+  & + & {
+    margin-left: -8px;
+  }
+}
+
+.overflow {
+  display: flex;
+  align-items: center;
+  height: 32px;
+  margin-left: -8px;
+  padding: 0 space(9);
+  border: 1px solid color("border");
+  border-radius: radius(8);
+  background: color("primary-faint");
+  box-shadow: shadow("ring-surface");
+  font-size: font-size("11-5");
+  font-weight: font-weight("semibold");
+  color: color("text-secondary");
+}

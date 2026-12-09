@@ -1,0 +1,68 @@
+@use "sass:map";
+@use "../abstracts/variables" as v;
+@use "colors" as c;
+
+// Emits every design token as a CSS custom property. Runtime theming (or a
+// future dark theme) overrides these on a [data-theme] selector; nothing else
+// needs to change.
+
+:root {
+  --font-family-base: #{v.$font-family-base};
+
+  @each $name, $value in c.$colors {
+    --color-#{$name}: #{$value};
+  }
+
+  $i: 1;
+  @each $value in c.$chart-palette {
+    --color-chart-#{$i}: #{$value};
+    $i: $i + 1;
+  }
+
+  @each $name, $value in v.$font-sizes {
+    --font-size-#{$name}: #{$value};
+  }
+
+  @each $alias, $step in v.$font-size-aliases {
+    --text-#{$alias}: var(--font-size-#{$step});
+  }
+
+  @each $name, $value in v.$font-weights {
+    --font-weight-#{$name}: #{$value};
+  }
+
+  @each $name, $value in v.$line-heights {
+    --line-height-#{$name}: #{$value};
+  }
+
+  @each $name, $value in v.$letter-spacings {
+    --letter-spacing-#{$name}: #{$value};
+  }
+
+  @each $name, $value in v.$spacing {
+    --space-#{$name}: #{$value};
+  }
+
+  @each $name, $value in v.$radii {
+    --radius-#{$name}: #{$value};
+  }
+
+  @each $name, $value in v.$control-heights {
+    --control-height-#{$name}: #{$value};
+  }
+
+  @each $name, $value in v.$shadows {
+    --shadow-#{$name}: #{$value};
+  }
+
+  @each $name, $value in v.$z-index {
+    --z-#{$name}: #{$value};
+  }
+
+  @each $name, $value in v.$layout {
+    --layout-#{$name}: #{$value};
+  }
+
+  --transition-fast: #{v.$transition-fast};
+  --transition-base: #{v.$transition-base};
+}

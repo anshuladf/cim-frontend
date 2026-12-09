@@ -1,0 +1,7 @@
+// Global stylesheet — imported once by the root layout. Only tokens and base
+// element styles live here; everything else is scoped in
+// *.module.scss files next to the component that uses it.
+@use "../styles/themes/theme";
+@use "../styles/base/reset";
+@use "../styles/base/typography";
+@use "../styles/base/global";

@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Create CIM — empty form</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body { margin: 0; font-family: "Segoe UI", SegoeUI, "Helvetica Neue", Helvetica, Arial, sans-serif; background: #EDEFF5; }
+a { color: #1F36C7; } a:hover { color: #15247F; }
+</style>
+</helmet>
+<div style="width: 1000px; height: 960px; box-sizing: border-box; padding: 40px; background: #EDEFF5; display: flex; justify-content: center; align-items: flex-start; font-family: &quot;Segoe UI&quot;, SegoeUI, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; color: #111827;">
+
+  <div style="width: 920px; background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 16px; box-shadow: 0 24px 48px -12px rgba(17, 24, 39, 0.18), 0 2px 6px rgba(17, 24, 39, 0.05); display: flex; flex-direction: column; overflow: hidden;">
+
+    <div style="padding: 24px 28px; border-bottom: 1px solid #E5E7EB; display: flex; align-items: flex-start; justify-content: space-between; gap: 24px;">
+      <div style="display: flex; flex-direction: column; gap: 5px;">
+        <h2 style="margin: 0; font-size: 20px; font-weight: 700; letter-spacing: -0.02em; color: #111827;">Create CIM</h2>
+        <p style="margin: 0; font-size: 13.5px; line-height: 1.5; color: #6B7280;">Set up your competition intelligence workspace.</p>
+      </div>
+      <button type="button" aria-label="Close" style="width: 36px; height: 36px; margin: -4px -6px 0 0; border: none; border-radius: 9px; background: transparent; color: #6B7280; display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0;">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M6.5 6.5l11 11"></path><path d="M17.5 6.5l-11 11"></path></svg>
+      </button>
+    </div>
+
+    <div style="padding: 24px 28px 28px; display: flex; flex-direction: column; gap: 28px;">
+
+      <div style="display: flex; flex-direction: column; gap: 16px;">
+        <div style="display: flex; align-items: center; gap: 12px;">
+          <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.11em; text-transform: uppercase; color: #6B7280; white-space: nowrap;">CIM Details</span>
+          <span style="flex-grow: 1; height: 1px; background: #E5E7EB;"></span>
+        </div>
+
+        <div style="display: grid; grid-template-columns: 1.1fr 0.95fr 1.25fr; gap: 18px; align-items: start;">
+          <div style="display: flex; flex-direction: column; gap: 7px;">
+            <label for="cim-title-empty" style="font-size: 13px; font-weight: 600; color: #1F2937;">CIM Title <span style="color: #D6335A;">*</span></label>
+            <input id="cim-title-empty" type="text" placeholder="e.g. Beauty Category Competition" style="height: 44px; box-sizing: border-box; padding: 0 14px; border: 1px solid #E5E7EB; border-radius: 10px; background: #FFFFFF; font-family: inherit; font-size: 14px; color: #111827;">
+            <span style="font-size: 12px; line-height: 1.45; color: #6B7280;">Give your intelligence workspace a name so you can easily identify it later.</span>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 7px;">
+            <label for="cim-date-empty" style="font-size: 13px; font-weight: 600; color: #1F2937;">Date Range <span style="color: #D6335A;">*</span></label>
+            <div style="height: 44px; box-sizing: border-box; padding: 0 14px; border: 1px solid #E5E7EB; border-radius: 10px; background: #FFFFFF; display: flex; align-items: center; justify-content: space-between; font-size: 14px; color: #9AA1AE; cursor: pointer;">
+              <span>Select date range</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6.5 9.5 5.5 5.5 5.5-5.5"></path></svg>
+            </div>
+            <span style="font-size: 12px; line-height: 1.45; color: #6B7280;">The period this workspace analyses.</span>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 7px;">
+            <span style="font-size: 13px; font-weight: 600; color: #1F2937;">Platforms <span style="color: #D6335A;">*</span></span>
+            <div style="min-height: 44px; box-sizing: border-box; padding: 0 40px 0 14px; border: 1px solid #E5E7EB; border-radius: 10px; background: #FFFFFF; position: relative; display: flex; align-items: center; font-size: 14px; color: #9AA1AE; cursor: pointer;">
+              <span>Select platforms</span>
+              <span style="position: absolute; right: 14px; top: 0; bottom: 0; display: flex; align-items: center; color: #6B7280;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6.5 9.5 5.5 5.5 5.5-5.5"></path></svg>
+              </span>
+            </div>
+            <span style="font-size: 12px; line-height: 1.45; color: #6B7280;">Pick one or more. Each brand gets a handle field per platform.</span>
+          </div>
+        </div>
+      </div>
+
+      <div style="display: flex; flex-direction: column; gap: 14px;">
+        <div style="display: flex; align-items: center; gap: 12px;">
+          <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.11em; text-transform: uppercase; color: #6B7280; white-space: nowrap;">Build From</span>
+          <span style="flex-grow: 1; height: 1px; background: #E5E7EB;"></span>
+        </div>
+        <p style="margin: 0; font-size: 13px; line-height: 1.55; color: #6B7280;">Choose what this workspace is built around. The brands you add are the same either way — this decides what their content is matched against.</p>
+        <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px;">
+        <button type="button" role="radio" aria-checked="false" style="padding: 14px; border-radius: 12px; font-family: inherit; display: flex; flex-direction: column; align-items: flex-start; gap: 8px; cursor: pointer; text-align: left; background: #FFFFFF; border: 1px solid #E5E7EB;">
+          <span style="display: flex; align-items: center; gap: 8px; width: 100%;"><span style="width: 16px; height: 16px; flex-shrink: 0; border-radius: 8px; background: #FFFFFF; border: 1.5px solid #C9CFDA;"></span><span style="font-size: 13.5px; font-weight: 600; color: #111827;">Category wise</span></span>
+          <span style="font-size: 12px; line-height: 1.5; color: #6B7280;">Track a whole category, then see how your brands sit inside it.</span>
+        </button>
+        <button type="button" role="radio" aria-checked="false" style="padding: 14px; border-radius: 12px; font-family: inherit; display: flex; flex-direction: column; align-items: flex-start; gap: 8px; cursor: pointer; text-align: left; background: #FFFFFF; border: 1px solid #E5E7EB;">
+          <span style="display: flex; align-items: center; gap: 8px; width: 100%;"><span style="width: 16px; height: 16px; flex-shrink: 0; border-radius: 8px; background: #FFFFFF; border: 1.5px solid #C9CFDA;"></span><span style="font-size: 13.5px; font-weight: 600; color: #111827;">Brand wise</span></span>
+          <span style="font-size: 12px; line-height: 1.5; color: #6B7280;">Compare a named set of brands against each other, nothing wider.</span>
+        </button>
+        <button type="button" role="radio" aria-checked="false" style="padding: 14px; border-radius: 12px; font-family: inherit; display: flex; flex-direction: column; align-items: flex-start; gap: 8px; cursor: pointer; text-align: left; background: #FFFFFF; border: 1px solid #E5E7EB;">
+          <span style="display: flex; align-items: center; gap: 8px; width: 100%;"><span style="width: 16px; height: 16px; flex-shrink: 0; border-radius: 8px; background: #FFFFFF; border: 1.5px solid #C9CFDA;"></span><span style="font-size: 13.5px; font-weight: 600; color: #111827;">Keyword wise</span></span>
+          <span style="font-size: 12px; line-height: 1.5; color: #6B7280;">Follow specific terms and see which brands own the conversation.</span>
+        </button>
+        </div>
+      </div>
+
+      <div style="display: flex; flex-direction: column; gap: 14px;">
+        <div style="display: flex; align-items: center; gap: 12px;">
+          <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.11em; text-transform: uppercase; color: #6B7280; white-space: nowrap;">Brands</span>
+          <span style="flex-grow: 1; height: 1px; background: #E5E7EB;"></span>
+          <span style="flex-shrink: 0; height: 24px; padding: 0 10px; border-radius: 6px; background: #F5F7FF; border: 1px solid #E5E7EB; display: flex; align-items: center; font-size: 11.5px; font-weight: 600; color: #4B5563; letter-spacing: 0.01em;">0 / 5 Brands</span>
+        </div>
+        <p style="margin: 0; font-size: 13px; line-height: 1.55; color: #6B7280; max-width: 560px;">Add the brands you want to analyze. You can start with your brand and add up to four more.</p>
+
+        <div style="border: 1px dashed #D6DBE5; border-radius: 12px; background: #FAFBFF; padding: 32px 24px; display: flex; flex-direction: column; align-items: center; gap: 12px;">
+          <span style="width: 40px; height: 40px; border-radius: 11px; background: #FFFFFF; border: 1px solid #E5E7EB; color: #1A2DA8; display: flex; align-items: center; justify-content: center;">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="7.4"></circle><circle cx="12" cy="12" r="3.1"></circle></svg>
+          </span>
+          <span style="font-size: 14px; font-weight: 600; color: #1F2937;">No brands added yet</span>
+          <span style="font-size: 13px; line-height: 1.5; color: #6B7280; text-align: center; max-width: 380px;">Start with your own brand. Competitive comparison unlocks when you add more.</span>
+          <button type="button" style="margin-top: 6px; height: 44px; padding: 0 18px; border: 1px solid #C8CFF2; border-radius: 10px; background: #EFF1FC; color: #15247F; font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer; display: flex; align-items: center; gap: 8px;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5.5v13"></path><path d="M5.5 12h13"></path></svg>
+            <span>Add Brand</span>
+          </button>
+        </div>
+      </div>
+
+    </div>
+
+    <div style="padding: 16px 28px; border-top: 1px solid #E5E7EB; background: #FFFFFF; display: flex; align-items: center; justify-content: space-between; gap: 16px;">
+      <button type="button" style="height: 44px; padding: 0 18px; border: 1px solid #E5E7EB; border-radius: 10px; background: #FFFFFF; color: #1F2937; font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer;">Cancel</button>
+      <div style="display: flex; align-items: center; gap: 14px;">
+        <span style="font-size: 12.5px; color: #6B7280;">Add at least one brand to continue</span>
+        <button type="button" disabled="disabled" style="height: 44px; padding: 0 22px; border: 1px solid #E5E7EB; border-radius: 10px; background: #EEF0F5; color: #9AA1AE; font-family: inherit; font-size: 14px; font-weight: 600; cursor: not-allowed;">Create CIM</button>
+      </div>
+    </div>
+
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1000,"height":960}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

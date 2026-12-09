@@ -1,0 +1,47 @@
+@use "abstracts" as *;
+
+.iconButton {
+  @include flex-center;
+  width: var(--icon-button-size);
+  height: var(--icon-button-size);
+  padding: 0;
+  border: none;
+  border-radius: var(--icon-button-radius);
+  background: transparent;
+  color: color("text-muted");
+  cursor: pointer;
+
+  &:disabled {
+    cursor: not-allowed;
+  }
+}
+
+.size28 {
+  --icon-button-size: 28px;
+  --icon-button-radius: #{radius(7)};
+}
+
+.size32 {
+  --icon-button-size: 32px;
+  --icon-button-radius: #{radius(8)};
+}
+
+.size34 {
+  --icon-button-size: 34px;
+  --icon-button-radius: #{radius(8)};
+}
+
+.size36 {
+  --icon-button-size: 36px;
+  --icon-button-radius: #{radius(9)};
+}
+
+// For use on the primary-coloured app header.
+.onDark {
+  color: color("text-inverse");
+}
+
+.pressed {
+  background: color("surface-hover");
+  color: color("text");
+}

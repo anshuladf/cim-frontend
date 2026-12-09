@@ -1,0 +1,21 @@
+@use "abstracts" as *;
+
+.panel {
+  @include floating-panel("menu");
+  z-index: z("floating");
+  display: flex;
+  flex-direction: column;
+  gap: space(2);
+  padding: space(6);
+  outline: none;
+}
+
+.matchTrigger {
+  width: var(--radix-popover-trigger-width);
+}
+
+.roomy {
+  gap: space(6);
+  padding: space(8);
+  box-shadow: shadow("menu-strong");
+}

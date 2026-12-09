@@ -1,0 +1,15 @@
+@use "../abstracts" as *;
+
+body {
+  font-family: var(--font-family-base);
+  color: color("text-strong");
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: color("primary");
+
+  &:hover {
+    color: color("primary-deep");
+  }
+}

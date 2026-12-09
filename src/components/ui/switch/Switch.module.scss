@@ -1,0 +1,48 @@
+@use "abstracts" as *;
+
+.root {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  padding: 0;
+  border: none;
+  border-radius: var(--switch-height);
+  width: var(--switch-width);
+  height: var(--switch-height);
+  background: var(--switch-off);
+  cursor: pointer;
+
+  &[data-state="checked"] {
+    background: color("primary");
+  }
+}
+
+.thumb {
+  display: block;
+  width: var(--switch-thumb);
+  height: var(--switch-thumb);
+  margin-left: 2px;
+  border-radius: var(--switch-thumb);
+  background: color("surface");
+  box-shadow: var(--switch-thumb-shadow);
+
+  [data-state="checked"] > & {
+    margin-left: calc(var(--switch-width) - var(--switch-thumb) - 2px);
+  }
+}
+
+.sm {
+  --switch-width: 34px;
+  --switch-height: 20px;
+  --switch-thumb: 16px;
+  --switch-off: #{color("border-control")};
+  --switch-thumb-shadow: 0 1px 2px rgba(17, 24, 39, 0.3);
+}
+
+.md {
+  --switch-width: 38px;
+  --switch-height: 21px;
+  --switch-thumb: 17px;
+  --switch-off: #{color("border-dashed")};
+  --switch-thumb-shadow: 0 1px 2px rgba(17, 24, 39, 0.25);
+}

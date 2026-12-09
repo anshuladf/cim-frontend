@@ -1,0 +1,186 @@
+// Compile-time design scales. These maps are the single source of truth:
+// themes/_theme.scss turns each one into CSS custom properties on :root, and
+// components read them through the helpers in _functions.scss.
+//
+// The scales mirror the values the product design actually uses (including its
+// half-pixel type steps), so moving a component onto tokens never changes how
+// it renders. Prefer the semantic aliases (e.g. text-body) over raw steps.
+
+$font-family-base: "Segoe UI", SegoeUI, "Helvetica Neue", Helvetica, Arial, sans-serif;
+
+// Keys are the pixel value with "-" for ".5" — font-size("12-5") is 12.5px.
+$font-sizes: (
+  "9": 9px,
+  "9-5": 9.5px,
+  "10": 10px,
+  "10-5": 10.5px,
+  "11": 11px,
+  "11-5": 11.5px,
+  "12": 12px,
+  "12-5": 12.5px,
+  "13": 13px,
+  "13-5": 13.5px,
+  "14": 14px,
+  "14-5": 14.5px,
+  "15": 15px,
+  "15-5": 15.5px,
+  "16": 16px,
+  "17": 17px,
+  "18": 18px,
+  "19": 19px,
+  "20": 20px,
+  "21": 21px,
+  "24": 24px,
+  "28": 28px,
+  "30": 30px,
+  "34": 34px,
+  "36": 36px,
+  "40": 40px,
+);
+
+// Semantic type roles used across modules.
+$font-size-aliases: (
+  "caption": "12",
+  "small": "12-5",
+  "label": "13",
+  "body": "13-5",
+  "control": "14",
+  "lead": "14-5",
+  "title-sm": "16",
+  "title": "20",
+  "page-title": "28",
+  "display": "40",
+);
+
+$font-weights: (
+  "regular": 400,
+  "medium": 500,
+  "semibold": 600,
+  "bold": 700,
+  "heavy": 800,
+);
+
+$line-heights: (
+  "none": 1,
+  "tight": 1.2,
+  "snug": 1.35,
+  "normal": 1.45,
+  "relaxed": 1.55,
+  "loose": 1.6,
+);
+
+$letter-spacings: (
+  "tightest": -0.035em,
+  "tighter": -0.025em,
+  "tight": -0.02em,
+  "snug": -0.01em,
+  "wide": 0.06em,
+  "wider": 0.08em,
+  "caps": 0.11em,
+  "widest": 0.14em,
+);
+
+// Spacing steps in px. space(14) is 14px.
+$spacing: (
+  "0": 0,
+  "1": 1px,
+  "2": 2px,
+  "3": 3px,
+  "4": 4px,
+  "5": 5px,
+  "6": 6px,
+  "7": 7px,
+  "8": 8px,
+  "9": 9px,
+  "10": 10px,
+  "11": 11px,
+  "12": 12px,
+  "14": 14px,
+  "16": 16px,
+  "18": 18px,
+  "20": 20px,
+  "22": 22px,
+  "24": 24px,
+  "26": 26px,
+  "28": 28px,
+  "30": 30px,
+  "32": 32px,
+  "36": 36px,
+  "40": 40px,
+  "48": 48px,
+  "56": 56px,
+  "64": 64px,
+);
+
+$radii: (
+  "2": 2px,
+  "3": 3px,
+  "4": 4px,
+  "5": 5px,
+  "6": 6px,
+  "7": 7px,
+  "8": 8px,
+  "9": 9px,
+  "10": 10px,
+  "11": 11px,
+  "12": 12px,
+  "14": 14px,
+  "16": 16px,
+  "18": 18px,
+  "20": 20px,
+  "full": 999px,
+);
+
+// Control sizes shared by buttons, inputs and selects.
+$control-heights: (
+  "xs": 24px,
+  "sm": 28px,
+  "md": 38px,
+  "field": 42px,
+  "lg": 44px,
+  "xl": 50px,
+);
+
+$shadows: (
+  "card": (0 1px 2px rgba(17, 24, 39, 0.04)),
+  "button": (0 1px 2px rgba(17, 24, 39, 0.12)),
+  "menu": (0 12px 24px -8px rgba(17, 24, 39, 0.16)),
+  "menu-strong": (0 12px 24px -8px rgba(17, 24, 39, 0.18)),
+  "nav-menu": (0 16px 32px -10px rgba(17, 24, 39, 0.22)),
+  "modal": (0 32px 64px -16px rgba(17, 24, 39, 0.35)),
+  "cta": (0 10px 22px -10px rgba(31, 54, 199, 0.6)),
+  "selected": (0 8px 20px -12px rgba(31, 54, 199, 0.45)),
+  "segment": (0 1px 2px rgba(17, 24, 39, 0.1)),
+  "ring-danger": (0 0 0 3px rgba(214, 51, 90, 0.12)),
+  "ring-surface": (0 0 0 2px #ffffff),
+);
+
+$z-index: (
+  "raised": 2,
+  "card-open": 5,
+  "dropdown": 6,
+  "popover": 8,
+  "sticky": 20,
+  "header": 30,
+  "modal": 100,
+  // Portalled menus/popovers float above everything, including modals.
+  "floating": 120,
+);
+
+// Layout widths of the current product screens (fixed-width desktop canvas).
+$layout: (
+  "app-width": 1440px,
+  "header-height": 64px,
+  "modal-width": 920px,
+);
+
+// Breakpoints follow the design's device frames (mobile 390, tablet 768/834, desktop 1440).
+$breakpoints: (
+  "sm": 390px,
+  "md": 768px,
+  "lg": 1024px,
+  "xl": 1440px,
+);
+
+$transition-fast: 120ms ease;
+$transition-base: 180ms ease;

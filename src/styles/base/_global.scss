@@ -1,0 +1,10 @@
+@use "../abstracts" as *;
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background: color("bg-page");
+}

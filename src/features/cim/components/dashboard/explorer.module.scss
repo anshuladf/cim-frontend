@@ -1,0 +1,531 @@
+@use "abstracts" as *;
+
+// ---------------------------------------------------------------- page
+
+.page {
+  padding: space(24) space(40) space(48);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: space(20);
+}
+
+// ---------------------------------------------------------------- drill banner
+
+.banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: space(10);
+  margin-bottom: space(18);
+  padding: space(10) space(12) space(10) space(14);
+  border: 1px solid color("highlight-border");
+  border-radius: radius(12);
+  background: color("highlight-bg");
+}
+
+.back {
+  display: flex;
+  align-items: center;
+  gap: space(4);
+  height: 30px;
+  padding: 0 space(10) 0 space(6);
+  border: 1px solid color("primary-border");
+  border-radius: radius(8);
+  background: color("surface");
+  font-family: inherit;
+  font-size: font-size("12-5");
+  font-weight: font-weight("semibold");
+  color: color("primary-deep");
+  cursor: pointer;
+}
+
+.source {
+  font-size: font-size("12-5");
+  font-weight: font-weight("semibold");
+  color: color("primary-deep");
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: space(6);
+  // 28px + border.
+  height: 30px;
+  padding: 0 space(4) 0 space(10);
+  border: 1px solid color("primary-border");
+  border-radius: 14px;
+  background: color("surface");
+  font-size: font-size("12-5");
+  color: color("text");
+}
+
+.chipKind {
+  color: color("text-muted");
+}
+
+.chipValue {
+  font-weight: font-weight("semibold");
+}
+
+.chipRemove {
+  @include flex-center;
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  border: none;
+  border-radius: 11px;
+  background: color("primary-subtle");
+  color: color("primary-deep");
+  cursor: pointer;
+}
+
+.clear {
+  height: 30px;
+  margin-left: auto;
+  padding: 0 space(10);
+  border: none;
+  border-radius: radius(8);
+  background: transparent;
+  font-family: inherit;
+  font-size: font-size("12-5");
+  font-weight: font-weight("semibold");
+  color: color("primary");
+  cursor: pointer;
+}
+
+// ---------------------------------------------------------------- results header
+
+.resultsHeader {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: space(24);
+  margin-bottom: space(18);
+}
+
+.resultsTitles {
+  display: flex;
+  flex-direction: column;
+  gap: space(4);
+}
+
+.resultsTitle {
+  margin: 0;
+  font-size: font-size(19);
+  font-weight: font-weight("bold");
+  letter-spacing: letter-spacing("tighter");
+  color: color("text-strong");
+}
+
+.resultsNote {
+  margin: 0;
+  font-size: font-size(13);
+  color: color("text-muted");
+}
+
+.resultsTools {
+  display: flex;
+  align-items: center;
+  gap: space(8);
+}
+
+// Placeholder sort control (sorting not built yet). 34px + border.
+.sort {
+  display: flex;
+  align-items: center;
+  gap: space(7);
+  height: 36px;
+  padding: 0 11px;
+  border: 1px solid color("border");
+  border-radius: radius(9);
+  background: color("surface");
+  font-size: font-size("12-5");
+  color: color("text");
+  white-space: nowrap;
+  cursor: pointer;
+
+  svg {
+    color: color("text-muted");
+  }
+}
+
+// ---------------------------------------------------------------- shared card bits
+
+.card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid color("border");
+  border-radius: radius(14);
+  background: color("surface");
+  box-shadow: shadow("card");
+}
+
+// Tier colours (data) arrive as --tier-bg / --tier-ink.
+.tier {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  background: var(--tier-bg);
+  font-weight: font-weight("bold");
+  color: var(--tier-ink);
+}
+
+// Round avatar ringed in the brand colour; the image fills the inside.
+.avatar {
+  position: relative;
+  flex-shrink: 0;
+  overflow: hidden;
+  border: 2px solid var(--brand);
+
+  img {
+    object-fit: cover;
+  }
+}
+
+// ---------------------------------------------------------------- creator card
+
+.creator {
+  padding: space(14) space(16) space(16);
+}
+
+.creatorTop {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: space(10);
+}
+
+.creatorTier {
+  height: 22px;
+  padding: 0 space(9);
+  border-radius: 11px;
+  font-size: font-size(11);
+}
+
+.platform {
+  display: flex;
+  align-items: center;
+}
+
+.creatorIdentity {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: space(8);
+  padding: space(6) 0 space(14);
+}
+
+.creatorAvatar {
+  // 76px image + 2px ring.
+  width: 80px;
+  height: 80px;
+  border-radius: 38px;
+}
+
+.handleRow {
+  display: flex;
+  align-items: center;
+  gap: space(6);
+}
+
+.handle {
+  font-size: font-size("14-5");
+  font-weight: font-weight("bold");
+  letter-spacing: letter-spacing("snug");
+  color: color("text-strong");
+}
+
+.verified {
+  @include flex-center;
+  flex-shrink: 0;
+  width: 15px;
+  height: 15px;
+  border-radius: 8px;
+  background: color("verified");
+  color: color("text-inverse");
+}
+
+.creatorName {
+  font-size: font-size("12-5");
+  color: color("text-muted");
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: space(12) space(10);
+  padding-top: space(14);
+  border-top: 1px solid color("border-subtle");
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: space(2);
+}
+
+.statLabel {
+  font-size: font-size(11);
+  color: color("text-muted");
+}
+
+.statNumber {
+  font-size: font-size(15);
+  font-weight: font-weight("bold");
+  letter-spacing: letter-spacing("tight");
+  color: color("text-strong");
+}
+
+.statPosts {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  // 22px + border.
+  height: 24px;
+  padding: 0 space(8);
+  border: 1px solid color("primary-border");
+  border-radius: radius(6);
+  background: color("primary-soft");
+  font-size: font-size("11-5");
+  font-weight: font-weight("bold");
+  color: color("primary-deep");
+}
+
+.statBrand {
+  font-size: font-size("12-5");
+  font-weight: font-weight("semibold");
+  color: var(--brand);
+}
+
+.creatorActions {
+  display: flex;
+  align-items: center;
+  gap: space(8);
+  margin-top: space(16);
+}
+
+.cardAction {
+  display: flex;
+  flex-grow: 1;
+  align-items: center;
+  justify-content: center;
+  gap: space(6);
+  height: 36px;
+  border-radius: radius(9);
+  font-family: inherit;
+  font-size: font-size("12-5");
+  font-weight: font-weight("semibold");
+  cursor: pointer;
+}
+
+.actionSecondary {
+  border: 1px solid color("primary-border");
+  background: color("surface");
+  color: color("primary-deep");
+}
+
+.actionPrimary {
+  border: none;
+  background: color("primary");
+  color: color("text-inverse");
+}
+
+// ---------------------------------------------------------------- post card
+
+.post {
+  overflow: hidden;
+}
+
+.postHeader {
+  display: flex;
+  align-items: center;
+  gap: space(9);
+  padding: space(12) space(14);
+}
+
+.postAvatar {
+  // 34px image + 1px ring (1.5px renders as 1px).
+  width: 36px;
+  height: 36px;
+  border-width: 1.5px;
+  border-radius: 17px;
+}
+
+.postWho {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+}
+
+.postHandleRow {
+  display: flex;
+  align-items: center;
+  gap: space(6);
+}
+
+.postHandle {
+  @include truncate;
+  font-size: font-size("12-5");
+  font-weight: font-weight("bold");
+  color: color("text-strong");
+}
+
+.postTier {
+  height: 18px;
+  padding: 0 space(7);
+  border-radius: 9px;
+  font-size: font-size("9-5");
+}
+
+.postName {
+  @include truncate;
+  font-size: font-size("11-5");
+  color: color("text-muted");
+}
+
+.media {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  // 210px + borders.
+  height: 212px;
+  border-top: 1px solid color("border-subtle");
+  border-bottom: 1px solid color("border-subtle");
+
+  img {
+    object-fit: cover;
+  }
+}
+
+.mediaBadge {
+  display: inline-flex;
+  align-items: center;
+  height: 22px;
+  padding: 0 space(9);
+  border-radius: radius(6);
+  font-size: font-size("10-5");
+}
+
+.format {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: var(--color-chart-2);
+  font-weight: font-weight("bold");
+  color: color("text-inverse");
+}
+
+.mediaTopRight {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: flex;
+  align-items: center;
+  gap: space(6);
+}
+
+.overlayBadge {
+  background: rgba(17, 24, 39, 0.8);
+  font-weight: font-weight("semibold");
+  color: color("text-inverse");
+}
+
+.platformBox {
+  @include flex-center;
+  width: 22px;
+  height: 22px;
+  border-radius: radius(6);
+  background: color("surface");
+}
+
+.play {
+  @include flex-center;
+  position: relative;
+  width: 52px;
+  height: 52px;
+  border-radius: 26px;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 4px 14px rgba(17, 24, 39, 0.28);
+  color: color("text-strong");
+}
+
+.duration {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  display: inline-flex;
+  align-items: center;
+  height: 20px;
+  padding: 0 7px;
+  border-radius: radius(5);
+  background: rgba(17, 24, 39, 0.8);
+  font-size: font-size("10-5");
+  font-weight: font-weight("semibold");
+  letter-spacing: 0.02em;
+  color: color("text-inverse");
+}
+
+.postBody {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  gap: space(10);
+  padding: space(12) space(14) space(14);
+}
+
+.caption {
+  display: block;
+  max-height: 38px;
+  overflow: hidden;
+  font-size: font-size("12-5");
+  line-height: 1.5;
+  color: color("text");
+}
+
+.postMeta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: space(10);
+}
+
+.date {
+  font-size: font-size("11-5");
+  color: color("text-placeholder");
+}
+
+.showPost {
+  font-size: font-size(12);
+  font-weight: font-weight("semibold");
+  text-decoration: none;
+}
+
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: space(10) space(8);
+  padding-top: space(10);
+  border-top: 1px solid color("border-subtle");
+}
+
+.metric {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.metricLabel {
+  font-size: font-size("10-5");
+  color: color("text-placeholder");
+}
+
+.metricValue {
+  font-size: font-size(13);
+  font-weight: font-weight("semibold");
+  color: color("text-strong");
+}

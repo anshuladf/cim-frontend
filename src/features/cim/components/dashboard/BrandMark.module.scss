@@ -1,0 +1,30 @@
+@use "abstracts" as *;
+
+// Brand initials in the brand's colour (colour is data: --brand / --brand-tint).
+// Size is the inner size; the 1.5px border (drawn at 1px) adds to it.
+.mark {
+  @include flex-center;
+  flex-shrink: 0;
+  width: calc(var(--mark-size) + 2px);
+  height: calc(var(--mark-size) + 2px);
+  border: 1.5px solid var(--brand);
+  border-radius: radius(6);
+  background: var(--brand-tint);
+  font-size: font-size("9-5");
+  font-weight: font-weight("bold");
+  color: color("text-strong");
+}
+
+.s20 {
+  --mark-size: 20px;
+  font-size: font-size(9);
+}
+
+.s22 {
+  --mark-size: 22px;
+  font-size: font-size(9);
+}
+
+.s24 {
+  --mark-size: 24px;
+}

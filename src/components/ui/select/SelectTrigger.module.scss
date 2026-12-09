@@ -1,0 +1,62 @@
+@use "abstracts" as *;
+
+// Field-styled button that opens a listbox panel. Shared by Select,
+// MultiSelect and feature-specific pickers.
+.trigger {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: var(--select-height, #{control-height("lg")});
+  padding: 0 40px 0 space(14);
+  border: 1px solid color("border");
+  border-radius: radius(10);
+  background: color("surface");
+  font-family: inherit;
+  text-align: left;
+  cursor: pointer;
+
+  &[data-invalid] {
+    @include invalid-ring;
+  }
+}
+
+// Compact variant (42px) used inside cards.
+.compact {
+  --select-height: #{control-height("field")};
+  padding: 0 38px 0 space(12);
+  border-radius: radius(9);
+
+  .chevron {
+    right: space(12);
+  }
+}
+
+// Grows to fit wrapped chips (MultiSelect).
+.multi {
+  flex-wrap: wrap;
+  gap: space(6);
+  height: auto;
+  min-height: control-height("lg");
+  padding: space(6) 40px space(6) space(8);
+}
+
+.value {
+  font-size: font-size(14);
+  color: color("text-strong");
+}
+
+.placeholder {
+  font-size: font-size(14);
+  color: color("text-placeholder");
+}
+
+.chevron {
+  position: absolute;
+  top: 0;
+  right: space(14);
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  color: color("text-muted");
+}

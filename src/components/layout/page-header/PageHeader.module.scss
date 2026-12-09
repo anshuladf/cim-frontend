@@ -1,0 +1,62 @@
+@use "abstracts" as *;
+
+.pageHeader {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: space(40);
+}
+
+.headings {
+  display: flex;
+  flex-direction: column;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: space(8);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: font-size(13);
+  color: color("text-muted");
+}
+
+.crumbItem {
+  display: contents;
+}
+
+.separator {
+  color: color("border-control");
+}
+
+.current {
+  font-weight: font-weight("semibold");
+  color: color("text");
+}
+
+.title {
+  margin: space(10) 0 0;
+  font-size: font-size(28);
+  line-height: line-height("tight");
+  font-weight: font-weight("bold");
+  letter-spacing: letter-spacing("tighter");
+  color: color("text-strong");
+}
+
+.description {
+  max-width: 620px;
+  margin: space(6) 0 0;
+  font-size: font-size("14-5");
+  line-height: line-height("loose");
+  color: color("text-secondary");
+  text-wrap: pretty;
+}
+
+.actions {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: space(12);
+}

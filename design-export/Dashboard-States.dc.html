@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CIM Dashboard — data states</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body { margin: 0; font-family: "Segoe UI", SegoeUI, "Helvetica Neue", Helvetica, Arial, sans-serif; background: #FAFBFF; }
+@keyframes cim-pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.55; } }
+.cim-skel { animation: cim-pulse 1.4s ease-in-out infinite; }
+</style>
+</helmet>
+<div style="width: 1440px; height: 1480px; box-sizing: border-box; padding: 40px; background: #FAFBFF; font-family: &quot;Segoe UI&quot;, SegoeUI, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; color: #111827; display: flex; flex-direction: column; gap: 28px;">
+
+  <div style="display: flex; flex-direction: column; gap: 5px;">
+    <h1 style="margin: 0; font-size: 22px; font-weight: 700; letter-spacing: -0.025em; color: #111827;">Dashboard data states</h1>
+    <p style="margin: 0; font-size: 13.5px; color: #4B5563;">Every state the dashboard has to survive before the numbers arrive.</p>
+  </div>
+
+  <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; align-items: start;">
+
+    <div style="display: flex; flex-direction: column; gap: 10px;">
+      <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.11em; text-transform: uppercase; color: #6B7280;">1 · Loading</span>
+      <div style="background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 14px; padding: 20px; display: flex; flex-direction: column; gap: 18px;">
+        <div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px;">
+          <div class="cim-skel" style="height: 92px; border-radius: 10px; background: #F1F4F9;"></div>
+          <div class="cim-skel" style="height: 92px; border-radius: 10px; background: #F1F4F9;"></div>
+          <div class="cim-skel" style="height: 92px; border-radius: 10px; background: #F1F4F9;"></div>
+          <div class="cim-skel" style="height: 92px; border-radius: 10px; background: #F1F4F9;"></div>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 10px;">
+          <div class="cim-skel" style="width: 180px; height: 14px; border-radius: 4px; background: #F1F4F9;"></div>
+          <div class="cim-skel" style="height: 150px; border-radius: 10px; background: #F1F4F9;"></div>
+        </div>
+        <div style="display: flex; align-items: center; gap: 9px; font-size: 12.5px; color: #6B7280;">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8.6" stroke="#D6DBE5" stroke-width="2.4"></circle><path d="M12 3.4a8.6 8.6 0 0 1 8.6 8.6" stroke="#1F36C7" stroke-width="2.4" stroke-linecap="round"></path></svg>
+          <span>Building the comparison for 5 brands across 3 platforms…</span>
+        </div>
+      </div>
+      <p style="margin: 0; font-size: 12px; line-height: 1.5; color: #6B7280;">Skeletons keep the real layout so nothing jumps when data lands. Controls stay usable during load.</p>
+    </div>
+
+    <div style="display: flex; flex-direction: column; gap: 10px;">
+      <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.11em; text-transform: uppercase; color: #6B7280;">2 · No data for these filters</span>
+      <div style="background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 14px; padding: 48px 40px; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center; min-height: 268px; justify-content: center;">
+        <span style="width: 44px; height: 44px; border-radius: 12px; background: #F5F7FF; border: 1px solid #E5E7EB; color: #6B7280; display: flex; align-items: center; justify-content: center;">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4.5 19.5V4.5"></path><path d="M4.5 19.5h15"></path><path d="M8.5 16v-2"></path><path d="M13 16v-2"></path><path d="M17.5 16v-2"></path></svg>
+        </span>
+        <span style="font-size: 15px; font-weight: 600; color: #111827;">No activity in this range</span>
+        <span style="font-size: 13px; line-height: 1.55; color: #6B7280; max-width: 400px;">None of the shown brands posted on YouTube between 1 and 31 May. Widen the date range or switch platform.</span>
+        <div style="margin-top: 8px; display: flex; gap: 8px;">
+          <button type="button" style="height: 38px; padding: 0 14px; border: 1px solid #E5E7EB; border-radius: 9px; background: #FFFFFF; color: #1F2937; font-family: inherit; font-size: 13px; font-weight: 600; cursor: pointer;">Reset filters</button>
+          <button type="button" style="height: 38px; padding: 0 14px; border: none; border-radius: 9px; background: #1F36C7; color: #FFFFFF; font-family: inherit; font-size: 13px; font-weight: 600; cursor: pointer;">All platforms</button>
+        </div>
+      </div>
+      <p style="margin: 0; font-size: 12px; line-height: 1.5; color: #6B7280;">Names the filters responsible and offers the fix, rather than showing an empty chart.</p>
+    </div>
+
+    <div style="display: flex; flex-direction: column; gap: 10px;">
+      <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.11em; text-transform: uppercase; color: #6B7280;">3 · Partial data</span>
+      <div style="background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 14px; overflow: hidden;">
+        <div style="padding: 10px 16px; background: #F5F7FF; border-bottom: 1px solid #E5E7EB; display: flex; align-items: center; gap: 9px; font-size: 12.5px; color: #4B5563;">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="8.4"></circle><path d="M12 11.4v4.4"></path><path d="M12 8.3h.01"></path></svg>
+          <span>Data available through <strong style="font-weight: 600; color: #1F2937;">31 May</strong>. May is a partial month.</span>
+        </div>
+        <div style="padding: 18px 20px;">
+          <svg width="100%" height="150" viewBox="0 0 560 150" fill="none" role="img" aria-label="Chart with the final period shaded as incomplete">
+            <line x1="20" x2="548" y1="126" y2="126" stroke="#D6DBE5"></line>
+            <line x1="20" x2="548" y1="86" y2="86" stroke="#EEF1F6"></line>
+            <line x1="20" x2="548" y1="46" y2="46" stroke="#EEF1F6"></line>
+            <rect x="482" y="14" width="66" height="112" fill="#111827" fill-opacity="0.04"></rect>
+            <path d="M20 106 L86 96 L152 100 L218 78 L284 66 L350 72 L416 48 L482 40" style="fill: none; stroke: #E4573D; stroke-width: 2; stroke-linecap: round;"></path>
+            <path d="M482 40 L548 58" style="fill: none; stroke: #E4573D; stroke-width: 2; stroke-dasharray: 4 4; stroke-linecap: round;"></path>
+            <path d="M20 118 L86 112 L152 108 L218 104 L284 94 L350 90 L416 82 L482 74" style="fill: none; stroke: #2E7BE0; stroke-width: 2; stroke-linecap: round;"></path>
+            <path d="M482 74 L548 88" style="fill: none; stroke: #2E7BE0; stroke-width: 2; stroke-dasharray: 4 4; stroke-linecap: round;"></path>
+            <text x="515" y="140" text-anchor="middle" style="font-size: 10px; fill: #9AA1AE;">May (partial)</text>
+            <text x="20" y="140" text-anchor="middle" style="font-size: 10px; fill: #9AA1AE;">Oct</text>
+          </svg>
+        </div>
+      </div>
+      <p style="margin: 0; font-size: 12px; line-height: 1.5; color: #6B7280;">The incomplete period is shaded and its line dashed, so a partial month never reads as a drop.</p>
+    </div>
+
+    <div style="display: flex; flex-direction: column; gap: 10px;">
+      <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.11em; text-transform: uppercase; color: #6B7280;">4 · Error</span>
+      <div style="background: #FFFFFF; border: 1px solid #F1C6D2; border-radius: 14px; padding: 48px 40px; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center; min-height: 268px; justify-content: center;">
+        <span style="width: 44px; height: 44px; border-radius: 12px; background: #FDECF1; border: 1px solid #F8D3DD; color: #C02A52; display: flex; align-items: center; justify-content: center;">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="8.4"></circle><path d="M12 8v4.6"></path><path d="M12 15.8h.01"></path></svg>
+        </span>
+        <span style="font-size: 15px; font-weight: 600; color: #111827;">Couldn't load this section</span>
+        <span style="font-size: 13px; line-height: 1.55; color: #6B7280; max-width: 400px;">Brand comparison didn't return. The rest of the dashboard is unaffected — only this section needs a retry.</span>
+        <div style="margin-top: 8px; display: flex; gap: 8px;">
+          <button type="button" style="height: 38px; padding: 0 14px; border: none; border-radius: 9px; background: #1F36C7; color: #FFFFFF; font-family: inherit; font-size: 13px; font-weight: 600; cursor: pointer;">Retry section</button>
+          <button type="button" style="height: 38px; padding: 0 14px; border: 1px solid #E5E7EB; border-radius: 9px; background: #FFFFFF; color: #1F2937; font-family: inherit; font-size: 13px; font-weight: 600; cursor: pointer;">Report a problem</button>
+        </div>
+        <span style="margin-top: 4px; font-size: 11.5px; color: #9AA1AE;">Reference CIM-4182 · 31 May 14:06</span>
+      </div>
+      <p style="margin: 0; font-size: 12px; line-height: 1.5; color: #6B7280;">Errors are scoped to the section that failed, never the whole page.</p>
+    </div>
+
+    <div style="display: flex; flex-direction: column; gap: 10px;">
+      <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.11em; text-transform: uppercase; color: #6B7280;">5 · Chart hover</span>
+      <div style="background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 14px; padding: 18px 20px; position: relative; min-height: 220px;">
+        <svg width="100%" height="180" viewBox="0 0 560 180" fill="none" role="img" aria-label="Chart with a hover tooltip">
+          <line x1="20" x2="548" y1="150" y2="150" stroke="#D6DBE5"></line>
+          <line x1="20" x2="548" y1="106" y2="106" stroke="#EEF1F6"></line>
+          <line x1="20" x2="548" y1="62" y2="62" stroke="#EEF1F6"></line>
+          <line x1="284" x2="284" y1="18" y2="150" stroke="#C8CFF2" stroke-width="1" stroke-dasharray="3 3"></line>
+          <path d="M20 128 L108 118 L196 122 L284 96 L372 84 L460 62 L548 48" style="fill: none; stroke: #E4573D; stroke-width: 2;"></path>
+          <path d="M20 140 L108 134 L196 130 L284 118 L372 112 L460 100 L548 92" style="fill: none; stroke: #D6336C; stroke-width: 2;"></path>
+          <path d="M20 146 L108 144 L196 138 L284 136 L372 128 L460 124 L548 118" style="fill: none; stroke: #2E7BE0; stroke-width: 2;"></path>
+          <circle cx="284" cy="96" r="3.6" fill="#FFFFFF" stroke="#E4573D" stroke-width="2"></circle>
+          <circle cx="284" cy="118" r="3.6" fill="#FFFFFF" stroke="#D6336C" stroke-width="2"></circle>
+          <circle cx="284" cy="136" r="3.6" fill="#FFFFFF" stroke="#2E7BE0" stroke-width="2"></circle>
+        </svg>
+        <div style="position: absolute; left: 300px; top: 34px; width: 196px; background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 10px; box-shadow: 0 12px 24px -8px rgba(17, 24, 39, 0.20); padding: 10px 12px; display: flex; flex-direction: column; gap: 8px;">
+          <span style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #6B7280;">September 2025</span>
+          <div style="display: flex; align-items: center; gap: 8px;"><span style="width: 8px; height: 8px; border-radius: 3px; background: #E4573D;"></span><span style="flex-grow: 1; font-size: 12.5px; color: #4B5563;">Lakme</span><span style="font-size: 12.5px; font-weight: 600; color: #111827;">1,700</span></div>
+          <div style="display: flex; align-items: center; gap: 8px;"><span style="width: 8px; height: 8px; border-radius: 3px; background: #D6336C;"></span><span style="flex-grow: 1; font-size: 12.5px; color: #4B5563;">Maybelline</span><span style="font-size: 12.5px; font-weight: 600; color: #111827;">1,050</span></div>
+          <div style="display: flex; align-items: center; gap: 8px;"><span style="width: 8px; height: 8px; border-radius: 3px; background: #2E7BE0;"></span><span style="flex-grow: 1; font-size: 12.5px; color: #4B5563;">L'Oréal</span><span style="font-size: 12.5px; font-weight: 600; color: #111827;">810</span></div>
+          <span style="padding-top: 6px; border-top: 1px solid #EEF1F6; font-size: 11px; color: #9AA1AE;">Posts · all platforms</span>
+        </div>
+      </div>
+      <p style="margin: 0; font-size: 12px; line-height: 1.5; color: #6B7280;">One tooltip for all visible brands at that point, ordered as the lines sit. A crosshair marks the period.</p>
+    </div>
+
+    <div style="display: flex; flex-direction: column; gap: 10px;">
+      <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.11em; text-transform: uppercase; color: #6B7280;">6 · Platform-specific metric</span>
+      <div style="background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 14px; padding: 20px; display: flex; flex-direction: column; gap: 14px; min-height: 268px;">
+        <div style="display: flex; align-items: center; gap: 2px; padding: 3px; border: 1px solid #E5E7EB; border-radius: 9px; background: #F7F9FC; align-self: flex-start;">
+          <span style="height: 30px; padding: 0 12px; border-radius: 7px; color: #6B7280; font-size: 12.5px; font-weight: 600; display: flex; align-items: center;">Posts</span>
+          <span style="height: 30px; padding: 0 12px; border-radius: 7px; color: #6B7280; font-size: 12.5px; font-weight: 600; display: flex; align-items: center;">Engagement</span>
+          <span style="height: 30px; padding: 0 12px; border-radius: 7px; background: #FFFFFF; color: #15247F; font-size: 12.5px; font-weight: 600; display: flex; align-items: center; box-shadow: 0 1px 2px rgba(17, 24, 39, 0.10);">Views</span>
+        </div>
+        <div style="flex-grow: 1; border: 1px dashed #D6DBE5; border-radius: 10px; background: #FAFBFF; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; text-align: center; padding: 24px 32px;">
+          <span style="font-size: 14px; font-weight: 600; color: #1F2937;">Views are measured differently on each platform</span>
+          <span style="font-size: 13px; line-height: 1.55; color: #6B7280; max-width: 420px;">Instagram reel views and YouTube video views are not the same measurement, so they are not combined.</span>
+          <div style="margin-top: 4px; display: flex; gap: 8px;">
+            <button type="button" style="height: 34px; padding: 0 12px; border: 1px solid #E5E7EB; border-radius: 8px; background: #FFFFFF; color: #1F2937; font-family: inherit; font-size: 12.5px; font-weight: 600; cursor: pointer;">Instagram</button>
+            <button type="button" style="height: 34px; padding: 0 12px; border: 1px solid #E5E7EB; border-radius: 8px; background: #FFFFFF; color: #1F2937; font-family: inherit; font-size: 12.5px; font-weight: 600; cursor: pointer;">YouTube</button>
+          </div>
+        </div>
+      </div>
+      <p style="margin: 0; font-size: 12px; line-height: 1.5; color: #6B7280;">Rather than silently summing incompatible numbers, the dashboard refuses and offers the platform choice.</p>
+    </div>
+
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1480}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

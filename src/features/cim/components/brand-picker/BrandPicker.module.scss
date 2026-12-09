@@ -1,0 +1,92 @@
+@use "abstracts" as *;
+
+.search {
+  display: flex;
+  align-items: center;
+  gap: space(8);
+  height: 36px;
+  padding: 0 space(10);
+  border: 1px solid color("border");
+  border-radius: radius(8);
+  background: color("surface");
+}
+
+.searchIcon {
+  flex-shrink: 0;
+  color: color("text-muted");
+}
+
+.searchInput {
+  height: 34px;
+  font-size: font-size("13-5");
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: space(2);
+  max-height: 168px;
+  overflow-y: auto;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  gap: space(9);
+  height: control-height("md");
+  padding: 0 space(10);
+  border: none;
+  border-radius: radius(8);
+  background: transparent;
+  font-family: inherit;
+  font-size: font-size(13);
+  color: color("text");
+  cursor: pointer;
+
+  &[aria-selected="true"] {
+    background: color("primary-soft");
+    font-weight: font-weight("semibold");
+    color: color("primary-deep");
+  }
+
+  &[aria-disabled="true"] {
+    color: color("text-placeholder");
+    cursor: not-allowed;
+  }
+}
+
+.mark {
+  @include flex-center;
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  border: 1px solid color("border");
+  border-radius: radius(6);
+  background: color("primary-faint");
+  font-size: font-size(9);
+  font-weight: font-weight("bold");
+  color: color("text");
+
+  [aria-disabled="true"] > & {
+    color: color("text-placeholder");
+  }
+}
+
+.name {
+  @include truncate;
+  flex-grow: 1;
+  min-width: 0;
+  text-align: left;
+}
+
+.taken {
+  flex-shrink: 0;
+  font-size: font-size("10-5");
+  color: color("text-placeholder");
+}
+
+.empty {
+  padding: space(12) space(10);
+  font-size: font-size("12-5");
+  color: color("text-muted");
+}

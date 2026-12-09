@@ -1,0 +1,45 @@
+@use "abstracts" as *;
+
+.content {
+  @include floating-panel("menu-strong");
+  z-index: z("floating");
+  display: flex;
+  flex-direction: column;
+  gap: space(2);
+  min-width: 194px;
+  padding: space(6);
+  outline: none;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  height: control-height("md");
+  padding: 0 space(10);
+  border-radius: radius(8);
+  font-size: font-size("13-5");
+  color: color("text");
+  cursor: pointer;
+  outline: none;
+  user-select: none;
+
+  // Keyboard users get a highlight; pointer hover stays flat as in the design.
+  &:focus-visible {
+    background: color("surface-hover");
+  }
+
+  &[data-disabled] {
+    color: color("text-placeholder");
+    cursor: not-allowed;
+  }
+}
+
+.danger {
+  color: color("danger-text");
+}
+
+.separator {
+  height: 1px;
+  margin: space(4) space(6);
+  background: color("border-subtle");
+}

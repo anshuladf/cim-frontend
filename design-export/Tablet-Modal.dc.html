@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Create CIM — tablet</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body { margin: 0; font-family: "Segoe UI", SegoeUI, "Helvetica Neue", Helvetica, Arial, sans-serif; background: #EDEFF5; }
+a { color: #1F36C7; } a:hover { color: #15247F; }
+</style>
+</helmet>
+<div style="width: 765px; height: 1037px; box-sizing: border-box; padding: 40px 32px; background: #EDEFF5; display: flex; justify-content: center; align-items: flex-start; font-family: &quot;Segoe UI&quot;, SegoeUI, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; color: #111827">
+
+  <div style="width: 640px; background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 16px; box-shadow: 0 24px 48px -12px rgba(17, 24, 39, 0.18), 0 2px 6px rgba(17, 24, 39, 0.05); display: flex; flex-direction: column; overflow: hidden;">
+
+    <div style="padding: 22px 24px; border-bottom: 1px solid #E5E7EB; display: flex; align-items: flex-start; justify-content: space-between; gap: 20px;">
+      <div style="display: flex; flex-direction: column; gap: 5px;">
+        <h2 style="margin: 0; font-size: 19px; font-weight: 700; letter-spacing: -0.02em; color: #111827;">Create CIM</h2>
+        <p style="margin: 0; font-size: 13px; line-height: 1.5; color: #6B7280;">Set up your competition intelligence workspace.</p>
+      </div>
+      <button type="button" aria-label="Close" style="width: 40px; height: 40px; margin: -6px -8px 0 0; border: none; border-radius: 9px; background: transparent; color: #6B7280; display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0;">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M6.5 6.5l11 11"></path><path d="M17.5 6.5l-11 11"></path></svg>
+      </button>
+    </div>
+
+    <div style="padding: 22px 24px 26px; display: flex; flex-direction: column; gap: 24px;">
+
+      <div style="display: flex; flex-direction: column; gap: 14px;">
+        <div style="display: flex; align-items: center; gap: 12px;">
+          <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.11em; text-transform: uppercase; color: #6B7280; white-space: nowrap;">CIM Details</span>
+          <span style="flex-grow: 1; height: 1px; background: #E5E7EB;"></span>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px;">
+          <div style="display: flex; flex-direction: column; gap: 7px;">
+            <label for="t-title" style="font-size: 13px; font-weight: 600; color: #1F2937;">CIM Title <span style="color: #D6335A;">*</span></label>
+            <input id="t-title" type="text" value="Beauty Category Competition" style="height: 46px; box-sizing: border-box; padding: 0 14px; border: 1px solid #E5E7EB; border-radius: 10px; background: #FFFFFF; font-family: inherit; font-size: 14px; color: #111827;">
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 7px;">
+            <span style="font-size: 13px; font-weight: 600; color: #1F2937;">Platforms <span style="color: #D6335A;">*</span></span>
+            <div style="min-height: 46px; box-sizing: border-box; padding: 6px 40px 6px 8px; border: 1px solid #E5E7EB; border-radius: 10px; background: #FFFFFF; position: relative; display: flex; align-items: center; flex-wrap: wrap; gap: 6px; cursor: pointer;">
+              <span style="height: 28px; padding: 0 6px 0 10px; border-radius: 7px; background: #F5F7FF; border: 1px solid #E5E7EB; display: flex; align-items: center; gap: 5px; font-size: 12.5px; color: #1F2937;">Instagram
+                <button type="button" aria-label="Remove Instagram" style="width: 18px; height: 18px; border: none; border-radius: 4px; background: transparent; color: #6B7280; display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0;"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6.5 6.5l11 11"></path><path d="M17.5 6.5l-11 11"></path></svg></button>
+              </span>
+              <span style="height: 28px; padding: 0 6px 0 10px; border-radius: 7px; background: #F5F7FF; border: 1px solid #E5E7EB; display: flex; align-items: center; gap: 5px; font-size: 12.5px; color: #1F2937;">YouTube
+                <button type="button" aria-label="Remove YouTube" style="width: 18px; height: 18px; border: none; border-radius: 4px; background: transparent; color: #6B7280; display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0;"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6.5 6.5l11 11"></path><path d="M17.5 6.5l-11 11"></path></svg></button>
+              </span>
+              <span style="position: absolute; right: 14px; top: 0; bottom: 0; display: flex; align-items: center; color: #6B7280;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6.5 9.5 5.5 5.5 5.5-5.5"></path></svg></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div style="display: flex; flex-direction: column; gap: 12px;">
+        <div style="display: flex; align-items: center; gap: 12px;">
+          <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.11em; text-transform: uppercase; color: #6B7280; white-space: nowrap;">Brands</span>
+          <span style="flex-grow: 1; height: 1px; background: #E5E7EB;"></span>
+          <span style="flex-shrink: 0; height: 24px; padding: 0 10px; border-radius: 6px; background: #EFF1FC; border: 1px solid #CFD6F4; display: flex; align-items: center; font-size: 11.5px; font-weight: 600; color: #15247F;">2 / 5 Brands</span>
+        </div>
+
+        <div style="border: 1px solid #CFD6F4; border-radius: 12px; background: #FFFFFF; overflow: hidden;">
+          <div style="padding: 11px 13px; background: #F8F9FE; border-bottom: 1px solid #E5E9FA; display: flex; align-items: center; justify-content: space-between; gap: 10px;">
+            <div style="display: flex; align-items: center; gap: 9px;">
+              <button type="button" aria-label="Collapse Brand 01" aria-expanded="true" style="width: 30px; height: 30px; border: none; border-radius: 7px; background: transparent; color: #6B7280; display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6.5 14.5 5.5-5.5 5.5 5.5"></path></svg>
+              </button>
+              <span style="width: 22px; height: 22px; border-radius: 6px; flex-shrink: 0; background: #1F36C7; box-shadow: inset 0 0 0 1px rgba(17, 24, 39, 0.12);" title="Assigned chart colour #1F36C7"></span>
+              <span style="font-size: 13.5px; font-weight: 600; color: #111827;">Lakme</span>
+              <span style="height: 22px; padding: 0 8px; border-radius: 5px; background: #ECEEFB; display: flex; align-items: center; font-size: 11px; font-weight: 600; color: #15247F;">Primary Brand</span>
+            </div>
+            <button type="button" style="height: 32px; padding: 0 10px; border: none; border-radius: 7px; background: transparent; color: #6B7280; font-family: inherit; font-size: 12.5px; font-weight: 500; display: flex; align-items: center; gap: 6px; cursor: pointer;">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 6.5h15"></path><path d="M9.5 6.5V5a1.5 1.5 0 0 1 1.5-1.5h2A1.5 1.5 0 0 1 14.5 5v1.5"></path><path d="M6.5 6.5 7.4 19a1.5 1.5 0 0 0 1.5 1.4h6.2a1.5 1.5 0 0 0 1.5-1.4l.9-12.5"></path></svg>
+              <span>Remove</span>
+            </button>
+          </div>
+          <div style="padding: 16px 13px 18px; display: flex; flex-direction: column; gap: 14px;">
+            <div style="display: flex; flex-direction: column; gap: 7px;">
+              <label for="t-brand" style="font-size: 12.5px; font-weight: 600; color: #1F2937;">Brand <span style="color: #D6335A;">*</span></label>
+              <div style="position: relative;">
+                <div id="t-brand" style="height: 44px; box-sizing: border-box; padding: 0 38px 0 12px; border: 1px solid #E5E7EB; border-radius: 9px; background: #FFFFFF; display: flex; align-items: center; font-size: 14px; color: #111827; cursor: pointer;">
+                  <span>Lakme</span>
+                  <span style="position: absolute; right: 12px; top: 0; bottom: 0; display: flex; align-items: center; color: #6B7280;">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6.5 9.5 5.5 5.5 5.5-5.5"></path></svg>
+                  </span>
+                </div>
+              </div>
+              <span style="font-size: 12px; line-height: 1.45; color: #6B7280;">Handles and content are matched automatically on every platform you selected.</span>
+            </div>
+          </div>
+        </div>
+
+        <div style="border: 1px solid #E5E7EB; border-radius: 12px; background: #FFFFFF; padding: 11px 13px; display: flex; align-items: center; justify-content: space-between; gap: 10px;">
+          <div style="display: flex; align-items: center; gap: 9px;">
+            <button type="button" aria-label="Expand Brand 02" aria-expanded="false" style="width: 30px; height: 30px; border: none; border-radius: 7px; background: transparent; color: #6B7280; display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0;">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6.5 9.5 5.5 5.5 5.5-5.5"></path></svg>
+            </button>
+            <span style="width: 22px; height: 22px; border-radius: 6px; flex-shrink: 0; background: #E4573D; box-shadow: inset 0 0 0 1px rgba(17, 24, 39, 0.12);" title="Assigned chart colour #E4573D"></span>
+            <span style="font-size: 13.5px; font-weight: 600; color: #111827;">Maybelline</span>
+            <span style="width: 1px; height: 16px; background: #E5E7EB;"></span>
+            <span style="font-size: 13px; color: #4B5563;">Maybelline</span>
+          </div>
+          <button type="button" aria-label="Remove Brand 02" style="width: 36px; height: 36px; border: none; border-radius: 7px; background: transparent; color: #6B7280; display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0;">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 6.5h15"></path><path d="M9.5 6.5V5a1.5 1.5 0 0 1 1.5-1.5h2A1.5 1.5 0 0 1 14.5 5v1.5"></path><path d="M6.5 6.5 7.4 19a1.5 1.5 0 0 0 1.5 1.4h6.2a1.5 1.5 0 0 0 1.5-1.4l.9-12.5"></path></svg>
+          </button>
+        </div>
+
+        <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
+          <button type="button" style="height: 44px; padding: 0 16px; border: 1px solid #C8CFF2; border-radius: 10px; background: #EFF1FC; color: #15247F; font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer; display: flex; align-items: center; gap: 8px;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5.5v13"></path><path d="M5.5 12h13"></path></svg>
+            <span>Add Brand</span>
+          </button>
+          <span style="font-size: 12.5px; color: #6B7280;">Add up to 3 more brands.</span>
+        </div>
+      </div>
+
+    </div>
+
+    <div style="padding: 14px 24px; border-top: 1px solid #E5E7EB; background: #FFFFFF; display: flex; align-items: center; justify-content: space-between; gap: 14px;">
+      <button type="button" style="height: 46px; padding: 0 18px; border: 1px solid #E5E7EB; border-radius: 10px; background: #FFFFFF; color: #1F2937; font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer;">Cancel</button>
+      <button type="button" style="height: 46px; padding: 0 22px; border: none; border-radius: 10px; background: #1F36C7; color: #FFFFFF; font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer; box-shadow: 0 1px 2px rgba(17, 24, 39, 0.12);">Create CIM</button>
+    </div>
+
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":768,"height":1040}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

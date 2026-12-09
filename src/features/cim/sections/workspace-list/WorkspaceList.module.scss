@@ -1,0 +1,87 @@
+@use "abstracts" as *;
+
+.list {
+  display: flex;
+  flex-direction: column;
+}
+
+.notice {
+  display: flex;
+  align-items: center;
+  gap: space(9);
+  margin: space(24) 0 0;
+  padding: space(12) space(16);
+  border: 1px solid color("success-border");
+  border-radius: radius(10);
+  background: color("success-bg");
+  font-size: font-size("13-5");
+  color: color("success-text");
+}
+
+.divider {
+  height: 1px;
+  margin: space(28) 0 0;
+  background: color("border");
+}
+
+.heading {
+  display: flex;
+  align-items: baseline;
+  gap: space(10);
+  margin: space(28) 0 0;
+}
+
+.title {
+  margin: 0;
+  font-size: font-size(16);
+  font-weight: font-weight("semibold");
+  letter-spacing: letter-spacing("snug");
+  color: color("text-strong");
+}
+
+.count {
+  font-size: font-size(13);
+  color: color("text-muted");
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: space(24);
+  margin: space(20) 0 0;
+}
+
+.createTile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: space(10);
+  min-height: 196px;
+  padding: space(20);
+  border: 1px dashed color("border-dashed");
+  border-radius: radius(14);
+  background: transparent;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.createIcon {
+  @include flex-center;
+  width: 36px;
+  height: 36px;
+  border-radius: radius(10);
+  background: color("primary-soft");
+  color: color("primary-strong");
+}
+
+.createTitle {
+  font-size: font-size(14);
+  font-weight: font-weight("semibold");
+  color: color("text");
+}
+
+.createHint {
+  font-size: font-size("12-5");
+  color: color("text-muted");
+}

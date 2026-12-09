@@ -1,0 +1,66 @@
+@use "abstracts" as *;
+
+// Shared tooltip card for every chart.
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: space(6);
+  min-width: 190px;
+  max-width: 260px;
+  padding: space(10) space(12);
+  border-radius: radius(10);
+  background: color("text-strong");
+  box-shadow: 0 12px 28px -10px rgba(17, 24, 39, 0.55);
+  color: color("text-inverse");
+  font-family: var(--font-family-base);
+  white-space: normal;
+}
+
+.head {
+  display: flex;
+  flex-direction: column;
+  gap: space(2);
+  padding-bottom: space(6);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.title {
+  font-size: font-size(13);
+  font-weight: font-weight("bold");
+  color: color("text-inverse");
+}
+
+.sub {
+  font-size: font-size(11);
+  color: #b9c2d6;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: space(14);
+  font-size: font-size(12);
+}
+
+.label {
+  display: flex;
+  align-items: center;
+  gap: space(7);
+  min-width: 0;
+  color: #d7dce8;
+}
+
+// Colour is the series colour (data).
+.dot {
+  flex-shrink: 0;
+  width: 8px;
+  height: 8px;
+  border-radius: 4px;
+}
+
+.value {
+  font-weight: font-weight("bold");
+  color: color("text-inverse");
+  white-space: nowrap;
+}

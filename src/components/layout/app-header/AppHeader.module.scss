@@ -1,0 +1,71 @@
+@use "abstracts" as *;
+
+.header {
+  position: relative;
+  z-index: z("header");
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: space-between;
+  gap: space(32);
+  height: var(--layout-header-height);
+  padding: 0 space(28);
+  background: color("primary-strong");
+}
+
+.start {
+  display: flex;
+  align-items: center;
+  gap: space(30);
+  min-width: 0;
+}
+
+.logo {
+  flex-shrink: 0;
+  font-size: font-size(21);
+  font-weight: font-weight("bold");
+  letter-spacing: letter-spacing("tightest");
+  color: color("text-inverse");
+}
+
+.end {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: space(16);
+}
+
+.context {
+  display: flex;
+  align-items: center;
+  gap: space(7);
+  height: 34px;
+  padding: 0 space(10);
+  border: none;
+  border-radius: radius(8);
+  background: transparent;
+  font-family: inherit;
+  font-size: font-size("13-5");
+  color: color("text-inverse");
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.avatar {
+  @include flex-center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border: none;
+  border-radius: 17px;
+  background: color("surface");
+  font-family: inherit;
+  font-size: font-size(14);
+  font-weight: font-weight("bold");
+  color: color("primary-deep");
+  cursor: pointer;
+}
+
+.chevron {
+  opacity: 0.7;
+}

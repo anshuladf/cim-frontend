@@ -1,0 +1,80 @@
+@use "abstracts" as *;
+
+// The overlay is also the scroll container, so tall dialogs scroll inside it
+// while the page behind stays put.
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: z("modal");
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: space(40) 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: color("overlay");
+}
+
+.panel {
+  display: flex;
+  flex-shrink: 0;
+  flex-direction: column;
+  width: var(--modal-width, var(--layout-modal-width));
+  border-radius: radius(16);
+  background: color("surface");
+  box-shadow: shadow("modal");
+  outline: none;
+}
+
+.header {
+  display: flex;
+  flex-shrink: 0;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: space(24);
+  padding: space(24) space(28);
+  border-bottom: 1px solid color("border");
+}
+
+.headings {
+  display: flex;
+  flex-direction: column;
+  gap: space(5);
+}
+
+.title {
+  margin: 0;
+  font-size: font-size(20);
+  font-weight: font-weight("bold");
+  letter-spacing: letter-spacing("tight");
+  color: color("text-strong");
+}
+
+.description {
+  margin: 0;
+  font-size: font-size("13-5");
+  line-height: 1.5;
+  color: color("text-muted");
+}
+
+.close {
+  margin: -4px -6px 0 0;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: space(24);
+  padding: space(24) space(28) space(26);
+}
+
+.footer {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: space-between;
+  gap: space(16);
+  padding: space(16) space(28);
+  border-top: 1px solid color("border");
+  background: color("surface");
+}

@@ -1,0 +1,24 @@
+@use "abstracts" as *;
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--form-section-gap, #{space(14)});
+}
+
+.heading {
+  display: flex;
+  align-items: center;
+  gap: space(12);
+}
+
+.title {
+  @include eyebrow;
+  margin: 0;
+}
+
+.rule {
+  flex-grow: 1;
+  height: 1px;
+  background: color("border");
+}

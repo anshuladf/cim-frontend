@@ -1,0 +1,71 @@
+@use "abstracts" as *;
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: space(12);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: space(20);
+}
+
+.titles {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: space(10);
+  min-width: 0;
+}
+
+.num {
+  font-size: font-size(12);
+  font-weight: font-weight("heavy");
+  letter-spacing: letter-spacing("wider");
+  color: color("primary");
+}
+
+.title {
+  margin: 0;
+  font-size: font-size(19);
+  font-weight: font-weight("bold");
+  letter-spacing: letter-spacing("tighter");
+  color: color("text-strong");
+}
+
+.note {
+  font-size: font-size(13);
+  color: color("text-muted");
+}
+
+.hint {
+  font-size: font-size("12-5");
+  font-weight: font-weight("semibold");
+  color: color("primary");
+}
+
+.actions {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: space(10);
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: space(18);
+  padding: space(20) space(24) space(22);
+  border: 1px solid color("border");
+  border-radius: radius(18);
+  background: color("surface");
+  box-shadow: shadow("card");
+}
+
+.footnote {
+  font-size: font-size(12);
+  color: color("text-muted");
+}

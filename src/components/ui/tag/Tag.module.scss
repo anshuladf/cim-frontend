@@ -1,0 +1,40 @@
+@use "abstracts" as *;
+
+.tag {
+  display: flex;
+  align-items: center;
+  gap: space(5);
+  height: 30px;
+  padding: 0 space(6) 0 space(10);
+  border-radius: radius(7);
+  font-size: font-size("12-5");
+}
+
+.neutral {
+  border: 1px solid color("border");
+  background: color("primary-faint");
+  color: color("text");
+
+  .remove {
+    color: color("text-muted");
+  }
+}
+
+.primary {
+  border: 1px solid color("primary-border");
+  background: color("primary-soft");
+  color: color("primary-deep");
+  font-weight: font-weight("semibold");
+
+  .remove {
+    color: color("primary-deep");
+  }
+}
+
+.remove {
+  @include flex-center;
+  width: 18px;
+  height: 18px;
+  border-radius: radius(4);
+  cursor: pointer;
+}

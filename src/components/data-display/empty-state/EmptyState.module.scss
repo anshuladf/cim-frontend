@@ -1,0 +1,53 @@
+@use "abstracts" as *;
+
+.emptyState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: space(10);
+  padding: space(30) space(24);
+  border: 1px dashed color("border-dashed");
+  border-radius: radius(12);
+  background: color("bg-page");
+}
+
+.title {
+  font-size: font-size(14);
+  font-weight: font-weight("semibold");
+  color: color("text");
+}
+
+.description {
+  max-width: 380px;
+  font-size: font-size(13);
+  line-height: 1.5;
+  text-align: center;
+  color: color("text-muted");
+}
+
+// The wrapper is layout-transparent so the action is a direct flex child.
+.action {
+  display: contents;
+
+  > * {
+    margin-top: space(6);
+  }
+}
+
+// Larger panel for empty result lists.
+.lg {
+  gap: space(8);
+  padding: space(48) space(24);
+  border-radius: radius(14);
+  background: color("surface");
+  text-align: center;
+
+  .title {
+    font-size: font-size("14-5");
+  }
+
+  .description {
+    max-width: none;
+    line-height: normal;
+  }
+}

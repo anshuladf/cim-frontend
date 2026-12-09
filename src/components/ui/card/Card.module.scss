@@ -1,0 +1,10 @@
+@use "abstracts" as *;
+
+// Override per use with --card-radius / --card-padding.
+.card {
+  border: 1px solid color("border");
+  border-radius: var(--card-radius, #{radius(14)});
+  background: color("surface");
+  box-shadow: shadow("card");
+  padding: var(--card-padding, #{space(20)});
+}

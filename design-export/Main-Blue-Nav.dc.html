@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CIM — Landing, blue navigation</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body { margin: 0; font-family: "Segoe UI", SegoeUI, "Helvetica Neue", Helvetica, Arial, sans-serif; background: #FAFBFF; }
+a { color: #1F36C7; } a:hover { color: #15247F; }
+.cim-rail { width: 76px; transition: width 0.18s ease, box-shadow 0.18s ease; }
+.cim-rail:hover { width: 268px; box-shadow: 0 12px 32px -12px rgba(17, 24, 39, 0.18); }
+.cim-rail-label { opacity: 0; pointer-events: none; transform: translateX(-4px); transition: opacity 0.16s ease, transform 0.16s ease; }
+.cim-rail:hover .cim-rail-label { opacity: 1; pointer-events: auto; transform: none; }
+.cim-rail-sub { display: none; }
+.cim-rail:hover .cim-rail-nav:hover .cim-rail-group-active .cim-rail-sub { display: none; }
+.cim-rail:hover .cim-rail-nav .cim-rail-group-active .cim-rail-sub { display: flex; }
+.cim-rail:hover .cim-rail-nav .cim-rail-group:hover .cim-rail-sub { display: flex; }
+.cim-rail-group > button:hover { background: #F7F9FC; }
+.cim-rail-dark:hover { box-shadow: 0 12px 32px -12px rgba(11, 20, 92, 0.45); }
+.cim-rail-dark .cim-rail-group > button:hover { background: rgba(255, 255, 255, 0.10); }
+.cim-rail-dark .cim-rail-sub > button:hover { background: rgba(255, 255, 255, 0.10); }
+.cim-rail-sub > button:hover { background: #F5F7FF; }
+.cim-rail-chev { transition: transform 0.16s ease; }
+.cim-rail-group-active .cim-rail-chev, .cim-rail-group:hover .cim-rail-chev { transform: rotate(90deg); }
+</style>
+</helmet>
+<div style="width: 1440px; height: 1120px; box-sizing: border-box; position: relative; display: flex; background: #FAFBFF; font-family: &quot;Segoe UI&quot;, SegoeUI, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; color: #111827;">
+
+  <div style="width: 76px; flex-shrink: 0;"></div>
+
+  <div class="cim-rail cim-rail-dark" style="position: absolute; left: 0; top: 0; bottom: 0; box-sizing: border-box; background: #1F36C7; border-right: 1px solid rgba(255, 255, 255, 0.10); display: flex; flex-direction: column; padding: 20px 16px; z-index: 2;">
+    <div style="flex-shrink: 0; height: 44px; margin-bottom: 16px; display: flex; align-items: center; gap: 12px;">
+      <span style="width: 44px; height: 44px; flex-shrink: 0; display: flex; align-items: center; justify-content: center;">
+        <img src="./assets/1c82c07f100fd12d7db45bc8c4ff4f35.png" alt="Adfluence" style="width: 38px; height: 38px; display: block;">
+      </span>
+      <span class="cim-rail-label" style="font-size: 15.5px; font-weight: 700; letter-spacing: -0.02em; color: #FFFFFF; white-space: nowrap;">Adfluence</span>
+    </div>
+    <div class="cim-rail-nav" style="flex-grow: 1; min-height: 0; overflow-y: auto; overflow-x: hidden; display: flex; flex-direction: column; align-items: stretch; gap: 4px;">
+      <div class="cim-rail-group cim-rail-group-active" style="flex-shrink: 0; display: flex; flex-direction: column;">
+        <button type="button" style="width: 100%; height: 44px; border: none; border-radius: 10px; background: transparent; display: flex; align-items: center; gap: 12px; cursor: pointer; padding: 0; font-family: inherit; text-align: left;">
+          <span style="width: 44px; height: 44px; flex-shrink: 0; border-radius: 10px; display: flex; align-items: center; justify-content: center; background: rgba(255, 255, 255, 0.18); color: #FFFFFF;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="7.4"></circle><circle cx="12" cy="12" r="3.1"></circle><path d="M12 4.6V2.8"></path><path d="M12 21.2v-1.8"></path><path d="M4.6 12H2.8"></path><path d="M21.2 12h-1.8"></path></svg></span>
+          <span class="cim-rail-label" style="flex-grow: 1; font-size: 13.5px; font-weight: 600; color: #FFFFFF; white-space: nowrap;">Strategise</span>
+          <span class="cim-rail-label cim-rail-chev" style="flex-shrink: 0; width: 22px; display: flex; align-items: center; justify-content: center; color: rgba(255, 255, 255, 0.55);"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9.5 6.5 5.5 5.5-5.5 5.5"></path></svg></span>
+        </button>
+        <div class="cim-rail-sub" style="flex-direction: column; gap: 2px; padding: 2px 0 6px;">
+          <button type="button" aria-current="page" style="height: 34px; border: none; border-radius: 8px; display: flex; align-items: center; padding: 0 10px 0 56px; font-family: inherit; font-size: 13px; white-space: nowrap; text-align: left; cursor: pointer; background: rgba(255, 255, 255, 0.18); color: #FFFFFF; font-weight: 600;">Competition Analysis</button>
+          <button type="button" style="height: 34px; border: none; border-radius: 8px; display: flex; align-items: center; padding: 0 10px 0 56px; font-family: inherit; font-size: 13px; white-space: nowrap; text-align: left; cursor: pointer; background: transparent; color: rgba(255, 255, 255, 0.72); font-weight: 400;">Category SOV</button>
+          <button type="button" style="height: 34px; border: none; border-radius: 8px; display: flex; align-items: center; padding: 0 10px 0 56px; font-family: inherit; font-size: 13px; white-space: nowrap; text-align: left; cursor: pointer; background: transparent; color: rgba(255, 255, 255, 0.72); font-weight: 400;">Content Inspiration</button>
+          <button type="button" style="height: 34px; border: none; border-radius: 8px; display: flex; align-items: center; padding: 0 10px 0 56px; font-family: inherit; font-size: 13px; white-space: nowrap; text-align: left; cursor: pointer; background: transparent; color: rgba(255, 255, 255, 0.72); font-weight: 400;">Brand Analysis</button>
+          <button type="button" style="height: 34px; border: none; border-radius: 8px; display: flex; align-items: center; padding: 0 10px 0 56px; font-family: inherit; font-size: 13px; white-space: nowrap; text-align: left; cursor: pointer; background: transparent; color: rgba(255, 255, 255, 0.72); font-weight: 400;">4V Dashboard</button>
+        </div>
+      </div>
+      <div class="cim-rail-group" style="flex-shrink: 0; display: flex; flex-direction: column;">
+        <button type="button" style="width: 100%; height: 44px; border: none; border-radius: 10px; background: transparent; display: flex; align-items: center; gap: 12px; cursor: pointer; padding: 0; font-family: inherit; text-align: left;">
+          <span style="width: 44px; height: 44px; flex-shrink: 0; border-radius: 10px; display: flex; align-items: center; justify-content: center; background: transparent; color: rgba(255, 255, 255, 0.72);"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="11" cy="11" r="6.4"></circle><path d="m16 16 4.2 4.2"></path></svg></span>
+          <span class="cim-rail-label" style="flex-grow: 1; font-size: 13.5px; font-weight: 600; color: rgba(255, 255, 255, 0.90); white-space: nowrap;">Discovery</span>
+          <span class="cim-rail-label cim-rail-chev" style="flex-shrink: 0; width: 22px; display: flex; align-items: center; justify-content: center; color: rgba(255, 255, 255, 0.55);"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9.5 6.5 5.5 5.5-5.5 5.5"></path></svg></span>
+        </button>
+        <div class="cim-rail-sub" style="flex-direction: column; gap: 2px; padding: 2px 0 6px;">
+          <button type="button" style="height: 34px; border: none; border-radius: 8px; display: flex; align-items: center; padding: 0 10px 0 56px; font-family: inherit; font-size: 13px; white-space: nowrap; text-align: left; cursor: pointer; background: transparent; color: rgba(255, 255, 255, 0.72); font-weight: 400;">Influencer Search</button>
+          <button type="button" style="height: 34px; border: none; border-radius: 8px; display: flex; align-items: center; padding: 0 10px 0 56px; font-family: inherit; font-size: 13px; white-space: nowrap; text-align: left; cursor: pointer; background: transparent; color: rgba(255, 255, 255, 0.72); font-weight: 400;">Most Used Creators</button>
+          <button type="button" style="height: 34px; border: none; border-radius: 8px; display: flex; align-items: center; padding: 0 10px 0 56px; font-family: inherit; font-size: 13px; white-space: nowrap; text-align: left; cursor: pointer; background: transparent; color: rgba(255, 255, 255, 0.72); font-weight: 400;">Influencer Roster</button>
+          <button type="button" style="height: 34px; border: none; border-radius: 8px; display: flex; align-items: center; padding: 0 10px 0 56px; font-family: inherit; font-size: 13px; white-space: nowrap; text-align: left; cursor: pointer; background: transparent; color: rgba(255, 255, 255, 0.72); font-weight: 400;">Affiliate Roster</button>
+          <button type="button" style="height: 34px; border: none; border-radius: 8px; display: flex; align-items: center; padding: 0 10px 0 56px; font-family: inherit; font-size: 13px; white-space: nowrap; text-align: left; cursor: pointer; background: transparent; color: rgba(255, 255, 255, 0.72); font-weight: 400;">Plan Validation</button>
+        </div>
+      </div>
+      <div class="cim-rail-group" style="flex-shrink: 0; display: flex; flex-direction: column;">
+        <button type="button" style="width: 100%; height: 44px; border: none; border-radius: 10px; background: transparent; display: flex; align-items: center; gap: 12px; cursor: pointer; padding: 0; font-family: inherit; text-align: left;">
+          <span style="width: 44px; height: 44px; flex-shrink: 0; border-radius: 10px; display: flex; align-items: center; justify-content: center; background: transparent; color: rgba(255, 255, 255, 0.72);"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M13.6 4.6c2.8-1 5-.8 5.8 0 .8.8 1 3 0 5.8-1 2.9-3 5.2-5.6 6.6L10 19l-5-5 2-3.8c1.4-2.6 3.7-4.6 6.6-5.6z"></path><circle cx="14.4" cy="9.6" r="1.6"></circle><path d="m7.2 16.8-2.4 2.4"></path></svg></span>
+          <span class="cim-rail-label" style="flex-grow: 1; font-size: 13.5px; font-weight: 600; color: rgba(255, 255, 255, 0.90); white-space: nowrap;">Ready to Deploy</span>
+          <span class="cim-rail-label cim-rail-chev" style="flex-shrink: 0; width: 22px; display: flex; align-items: center; justify-content: center; color: rgba(255, 255, 255, 0.55);"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9.5 6.5 5.5 5.5-5.5 5.5"></path></svg></span>
+        </button>
+        <div class="cim-rail-sub" style="flex-direction: column; gap: 2px; padding: 2px 0 6px;">
+          <button type="button" style="height: 34px; border: none; border-radius: 8px; display: flex; align-items: center; padding: 0 10px 0 56px; font-family: inherit; font-size: 13px; white-space: nowrap; text-align: left; cursor: pointer; background: transparent; color: rgba(255, 255, 255, 0.72); font-weight: 400;">Micro Nano Activation</button>
+          <button type="button" style="height: 34px; border: none; border-radius: 8px; display: flex; align-items: center; padding: 0 10px 0 56px; font-family: inherit; font-size: 13px; white-space: nowrap; text-align: left; cursor: pointer; background: transparent; color: rgba(255, 255, 255, 0.72); font-weight: 400;">Glow Up Academy</button>
+        </div>
+      </div>
+      <div class="cim-rail-group" style="flex-shrink: 0; display: flex; flex-direction: column;">
+        <button type="button" style="width: 100%; height: 44px; border: none; border-radius: 10px; background: transparent; display: flex; align-items: center; gap: 12px; cursor: pointer; padding: 0; font-family: inherit; text-align: left;">
+          <span style="width: 44px; height: 44px; flex-shrink: 0; border-radius: 10px; display: flex; align-items: center; justify-content: center; background: transparent; color: rgba(255, 255, 255, 0.72);"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3.2 12h3.6l2.4-6.2 4.2 12.4 2.4-6.2h4"></path></svg></span>
+          <span class="cim-rail-label" style="flex-grow: 1; font-size: 13.5px; font-weight: 600; color: rgba(255, 255, 255, 0.90); white-space: nowrap;">Execution</span>
+          <span class="cim-rail-label cim-rail-chev" style="flex-shrink: 0; width: 22px; display: flex; align-items: center; justify-content: center; color: rgba(255, 255, 255, 0.55);"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9.5 6.5 5.5 5.5-5.5 5.5"></path></svg></span>
+        </button>
+        <div class="cim-rail-sub" style="flex-direction: column; gap: 2px; padding: 2px 0 6px;">
+          <button type="button" style="height: 34px; border: none; border-radius: 8px; display: flex; align-items: center; padding: 0 10px 0 56px; font-family: inherit; font-size: 13px; white-space: nowrap; text-align: left; cursor: pointer; background: transparent; color: rgba(255, 255, 255, 0.72); font-weight: 400;">Video Analysis</button>
+          <button type="button" style="height: 34px; border: none; border-radius: 8px; display: flex; align-items: center; padding: 0 10px 0 56px; font-family: inherit; font-size: 13px; white-space: nowrap; text-align: left; cursor: pointer; background: transparent; color: rgba(255, 255, 255, 0.72); font-weight: 400;">Live Reporting</button>
+          <button type="button" style="height: 34px; border: none; border-radius: 8px; display: flex; align-items: center; padding: 0 10px 0 56px; font-family: inherit; font-size: 13px; white-space: nowrap; text-align: left; cursor: pointer; background: transparent; color: rgba(255, 255, 255, 0.72); font-weight: 400;">Reporting Overview</button>
+          <button type="button" style="height: 34px; border: none; border-radius: 8px; display: flex; align-items: center; padding: 0 10px 0 56px; font-family: inherit; font-size: 13px; white-space: nowrap; text-align: left; cursor: pointer; background: transparent; color: rgba(255, 255, 255, 0.72); font-weight: 400;">My Plans</button>
+        </div>
+      </div>
+    </div>
+    <div style="flex-shrink: 0; margin-top: 8px; padding-top: 14px; display: flex; flex-direction: column; gap: 12px;">
+      <span style="height: 1px; background: rgba(255, 255, 255, 0.18);"></span>
+      <button type="button" aria-label="Maya Kapoor — account" style="height: 44px; border-radius: 10px; border: none; background: transparent; display: flex; align-items: center; gap: 12px; cursor: pointer; padding: 0; font-family: inherit; text-align: left;">
+        <span style="width: 44px; height: 44px; flex-shrink: 0; display: flex; align-items: center; justify-content: center;">
+          <span style="width: 32px; height: 32px; border-radius: 16px; background: rgba(255, 255, 255, 0.18); border: 1px solid rgba(255, 255, 255, 0.28); color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 11.5px; font-weight: 700; letter-spacing: 0.01em;">MK</span>
+        </span>
+        <span class="cim-rail-label" style="display: flex; flex-direction: column; gap: 1px; min-width: 0;">
+          <span style="font-size: 13px; font-weight: 600; color: #FFFFFF; white-space: nowrap;">Maya Kapoor</span>
+          <span style="font-size: 11.5px; color: rgba(255, 255, 255, 0.72); white-space: nowrap;">maya.kapoor@adfluence.com</span>
+        </span>
+      </button>
+    </div>
+  </div>
+
+  <div style="flex-grow: 1; box-sizing: border-box; padding: 44px 64px 48px; display: flex; flex-direction: column; gap: 0; overflow: hidden;">
+
+    <div style="display: flex; align-items: center; gap: 8px; font-size: 13px; color: #6B7280;">
+      <span>Competition Intelligence</span>
+      <span style="color: #C9CFDA;">/</span>
+      <span style="color: #1F2937; font-weight: 600;">CIM</span>
+    </div>
+
+    <h1 style="margin: 14px 0 0; font-size: 28px; line-height: 1.2; font-weight: 700; letter-spacing: -0.025em; color: #111827;">Competition Intelligence</h1>
+    <p style="margin: 10px 0 0; max-width: 620px; font-size: 15px; line-height: 1.6; color: #4B5563; text-wrap: pretty;">Build a competitive intelligence workspace to understand how your brand performs against the brands that matter.</p>
+
+    <div style="height: 1px; background: #E5E7EB; margin: 36px 0 0;"></div>
+
+    <div style="margin: 36px 0 0; background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 16px; box-shadow: 0 1px 2px rgba(17, 24, 39, 0.04); padding: 60px 64px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 56px; align-items: center;">
+
+      <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 0;">
+        <div style="display: flex; align-items: center; gap: 8px;">
+          <span style="width: 6px; height: 6px; border-radius: 3px; background: #1F36C7;"></span>
+          <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #1A2DA8;">New workspace</span>
+        </div>
+        <h2 style="margin: 16px 0 0; font-size: 34px; line-height: 1.16; font-weight: 700; letter-spacing: -0.03em; color: #111827; max-width: 420px; text-wrap: balance;">Turn competition into intelligence.</h2>
+        <p style="margin: 14px 0 0; max-width: 430px; font-size: 15px; line-height: 1.65; color: #4B5563; text-wrap: pretty;">Create your first CIM workspace to analyze your brand and compare it with up to four additional brands.</p>
+        <button type="button" style="margin: 32px 0 0; height: 48px; padding: 0 24px; border: none; border-radius: 10px; background: #1F36C7; color: #FFFFFF; font-family: inherit; font-size: 15px; font-weight: 600; letter-spacing: -0.005em; cursor: pointer; display: flex; align-items: center; gap: 10px; box-shadow: 0 1px 2px rgba(17, 24, 39, 0.12);">
+          <span>Let's Start Competing</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13"></path><path d="m12.5 6 6 6-6 6"></path></svg>
+        </button>
+        <p style="margin: 14px 0 0; font-size: 13px; line-height: 1.5; color: #6B7280;">A single-brand workspace is valid — you can add more brands later.</p>
+      </div>
+
+      <div style="display: flex; justify-content: center;">
+        <svg width="440" height="330" viewBox="0 0 440 330" fill="none" role="img" aria-label="Diagram: one primary brand node connected to four surrounding brand nodes">
+          <defs>
+            <pattern id="cimDots" x="0" y="0" width="16" height="16" patternUnits="userSpaceOnUse">
+              <circle cx="1.2" cy="1.2" r="1.2" fill="#E5E7EB"></circle>
+            </pattern>
+            <radialGradient id="cimHalo" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#1F36C7" stop-opacity="0.13"></stop>
+              <stop offset="100%" stop-color="#1F36C7" stop-opacity="0"></stop>
+            </radialGradient>
+          </defs>
+
+          <rect x="0" y="0" width="440" height="330" fill="url(#cimDots)" opacity="0.75"></rect>
+
+          <circle cx="220" cy="165" r="146" stroke="#EAEDF4" stroke-width="1"></circle>
+          <circle cx="220" cy="165" r="104" stroke="#E5E9F1" stroke-width="1"></circle>
+          <circle cx="220" cy="165" r="62" stroke="#E0E5EF" stroke-width="1" stroke-dasharray="3 5"></circle>
+          <circle cx="220" cy="165" r="92" fill="url(#cimHalo)"></circle>
+
+          <path d="M220 165 96 70" stroke="#D9DEE9" stroke-width="1.2"></path>
+          <path d="M220 165 350 84" stroke="#1F36C7" stroke-width="1.4" stroke-opacity="0.45"></path>
+          <path d="M220 165 88 258" stroke="#1F36C7" stroke-width="1.4" stroke-opacity="0.45"></path>
+          <path d="M220 165 356 250" stroke="#D9DEE9" stroke-width="1.2"></path>
+
+          <path d="M96 70c92-22 190 6 254 14" stroke="#E3E7F0" stroke-width="1" stroke-dasharray="2 6"></path>
+          <path d="M88 258c78 34 192 22 268-8" stroke="#E3E7F0" stroke-width="1" stroke-dasharray="2 6"></path>
+
+          <circle cx="220" cy="165" r="38" fill="#FFFFFF" stroke="#1F36C7" stroke-width="1.6"></circle>
+          <circle cx="220" cy="165" r="24" fill="#ECEEFB"></circle>
+          <circle cx="220" cy="165" r="9" fill="#1F36C7"></circle>
+
+          <circle cx="96" cy="70" r="22" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.3"></circle>
+          <circle cx="96" cy="70" r="7" fill="#9AA4B5"></circle>
+
+          <circle cx="350" cy="84" r="22" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.3"></circle>
+          <circle cx="350" cy="84" r="7" fill="#00B8A9"></circle>
+
+          <circle cx="88" cy="258" r="22" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.3"></circle>
+          <circle cx="88" cy="258" r="7" fill="#FF5E7D"></circle>
+
+          <circle cx="356" cy="250" r="22" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.3"></circle>
+          <circle cx="356" cy="250" r="7" fill="#9AA4B5"></circle>
+
+          <g stroke="#C7CEDB" stroke-width="1.6" stroke-linecap="round">
+            <path d="M388 66v10"></path>
+            <path d="M394 61v15"></path>
+            <path d="M400 70v6"></path>
+          </g>
+          <g stroke="#C7CEDB" stroke-width="1.6" stroke-linecap="round">
+            <path d="M44 246v8"></path>
+            <path d="M50 240v14"></path>
+            <path d="M56 249v5"></path>
+          </g>
+        </svg>
+      </div>
+
+    </div>
+
+    <div style="margin: 36px 0 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px;">
+      <div style="border-top: 1px solid #E5E7EB; padding-top: 20px; display: flex; flex-direction: column; gap: 8px;">
+        <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.1em; color: #1F36C7;">01</span>
+        <h3 style="margin: 0; font-size: 15px; font-weight: 600; letter-spacing: -0.01em; color: #111827;">Compare Brands</h3>
+        <p style="margin: 0; font-size: 13.5px; line-height: 1.6; color: #6B7280; max-width: 320px;">Understand how selected brands perform across social platforms.</p>
+      </div>
+      <div style="border-top: 1px solid #E5E7EB; padding-top: 20px; display: flex; flex-direction: column; gap: 8px;">
+        <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.1em; color: #1F36C7;">02</span>
+        <h3 style="margin: 0; font-size: 15px; font-weight: 600; letter-spacing: -0.01em; color: #111827;">Identify Competitive Signals</h3>
+        <p style="margin: 0; font-size: 13.5px; line-height: 1.6; color: #6B7280; max-width: 320px;">Surface meaningful differences between brands, creators and content.</p>
+      </div>
+      <div style="border-top: 1px solid #E5E7EB; padding-top: 20px; display: flex; flex-direction: column; gap: 8px;">
+        <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.1em; color: #1F36C7;">03</span>
+        <h3 style="margin: 0; font-size: 15px; font-weight: 600; letter-spacing: -0.01em; color: #111827;">Build Your Intelligence Workspace</h3>
+        <p style="margin: 0; font-size: 13.5px; line-height: 1.6; color: #6B7280; max-width: 320px;">Create a reusable competitive intelligence view for your analysis.</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1120}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

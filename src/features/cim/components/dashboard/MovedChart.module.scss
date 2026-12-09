@@ -1,0 +1,76 @@
+@use "abstracts" as *;
+
+// Reserves the chart's height while its width is measured.
+.frame {
+  width: 100%;
+  height: 290px;
+}
+
+// Shading over the partial last month (plot-area coordinates).
+.partial {
+  position: absolute;
+  top: 20px;
+  left: var(--left);
+  width: var(--w);
+  height: 230px;
+  border-radius: 3px;
+  background: rgba(17, 24, 39, 0.04);
+  pointer-events: none;
+}
+
+.axisTitle {
+  position: absolute;
+  top: 135px;
+  left: 14px;
+  font-size: font-size("10-5");
+  font-weight: font-weight("bold");
+  line-height: 1;
+  letter-spacing: letter-spacing("wider");
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: color("text-muted");
+  transform: translate(-50%, -50%) rotate(-90deg);
+  pointer-events: none;
+}
+
+// Callout pill; position (the data point) comes from --x / --y.
+.callout {
+  position: absolute;
+  top: var(--y);
+  left: var(--x);
+  display: inline-flex;
+  align-items: center;
+  gap: space(4);
+  height: 24px;
+  padding: 0 space(8);
+  border: 1px solid;
+  border-radius: 11px;
+  box-shadow: 0 2px 6px rgba(17, 24, 39, 0.12);
+  font-size: font-size(11);
+  font-weight: font-weight("bold");
+  white-space: nowrap;
+  transform: translate(-50%, -100%);
+  pointer-events: none;
+}
+
+.below {
+  transform: translate(-50%, 0);
+}
+
+.peak {
+  border-color: color("positive-border");
+  background: color("positive-bg");
+  color: color("positive-text");
+}
+
+.low {
+  border-color: #f3c2b0;
+  background: color("negative-bg");
+  color: color("negative-text");
+}
+
+.neutral {
+  border-color: #d5dae3;
+  background: color("surface");
+  color: color("text-body");
+}

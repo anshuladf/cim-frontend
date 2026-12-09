@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CIM Dashboard — single brand</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body { margin: 0; font-family: "Segoe UI", SegoeUI, "Helvetica Neue", Helvetica, Arial, sans-serif; background: #FAFBFF; }
+a { color: #1F36C7; } a:hover { color: #15247F; }
+.cim-nav-menu { display: none; }
+.cim-nav-group:hover .cim-nav-menu { display: flex; }
+.cim-nav-group > button:hover { background: rgba(255, 255, 255, 0.14); }
+.cim-nav-menu > button:hover { background: #F5F7FF; }
+</style>
+</helmet>
+<div style="width: 1440px; height: 1720px; box-sizing: border-box; position: relative; overflow: hidden; display: flex; flex-direction: column; background: #FAFBFF; font-family: &quot;Segoe UI&quot;, SegoeUI, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; color: #111827;">
+
+  <div style="flex-shrink: 0; height: 64px; box-sizing: border-box; padding: 0 28px; background: #1A2DA8; display: flex; align-items: center; justify-content: space-between; gap: 32px; position: relative; z-index: 30;">
+    <div style="display: flex; align-items: center; gap: 30px; min-width: 0;">
+      <span style="font-size: 21px; font-weight: 700; letter-spacing: -0.035em; color: #FFFFFF; flex-shrink: 0;">adfluence</span>
+      <div style="display: flex; align-items: center; gap: 2px;">
+          <div class="cim-nav-group" style="position: relative;">
+            <button type="button" style="height: 64px; padding: 0 14px; border: none; background: transparent; color: #FFFFFF; font-family: inherit; font-size: 14px; cursor: pointer; display: flex; align-items: center; gap: 7px; white-space: nowrap; box-shadow: inset 0 -3px 0 #FFFFFF; font-weight: 600;">Strategise<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.7;"><path d="m6.5 9.5 5.5 5.5 5.5-5.5"></path></svg></button>
+            <div class="cim-nav-menu" style="position: absolute; left: 0; top: 64px; min-width: 236px; background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 12px; box-shadow: 0 16px 32px -10px rgba(17, 24, 39, 0.22); padding: 6px; flex-direction: column; gap: 2px;">
+              <button type="button" style="height: 38px; padding: 0 12px; border: none; border-radius: 8px; font-family: inherit; font-size: 13.5px; text-align: left; cursor: pointer; white-space: nowrap; background: #EFF1FC; color: #15247F; font-weight: 600;">Competition Analysis</button>
+              <button type="button" style="height: 38px; padding: 0 12px; border: none; border-radius: 8px; font-family: inherit; font-size: 13.5px; text-align: left; cursor: pointer; white-space: nowrap; background: transparent; color: #1F2937; font-weight: 400;">Category SOV</button>
+              <button type="button" style="height: 38px; padding: 0 12px; border: none; border-radius: 8px; font-family: inherit; font-size: 13.5px; text-align: left; cursor: pointer; white-space: nowrap; background: transparent; color: #1F2937; font-weight: 400;">Content Inspiration</button>
+              <button type="button" style="height: 38px; padding: 0 12px; border: none; border-radius: 8px; font-family: inherit; font-size: 13.5px; text-align: left; cursor: pointer; white-space: nowrap; background: transparent; color: #1F2937; font-weight: 400;">Brand Analysis</button>
+              <button type="button" style="height: 38px; padding: 0 12px; border: none; border-radius: 8px; font-family: inherit; font-size: 13.5px; text-align: left; cursor: pointer; white-space: nowrap; background: transparent; color: #1F2937; font-weight: 400;">4V Dashboard</button>
+            </div>
+          </div>
+          <div class="cim-nav-group" style="position: relative;">
+            <button type="button" style="height: 64px; padding: 0 14px; border: none; background: transparent; color: #FFFFFF; font-family: inherit; font-size: 14px; cursor: pointer; display: flex; align-items: center; gap: 7px; white-space: nowrap; font-weight: 500;">Discover<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.7;"><path d="m6.5 9.5 5.5 5.5 5.5-5.5"></path></svg></button>
+            <div class="cim-nav-menu" style="position: absolute; left: 0; top: 64px; min-width: 236px; background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 12px; box-shadow: 0 16px 32px -10px rgba(17, 24, 39, 0.22); padding: 6px; flex-direction: column; gap: 2px;">
+              <button type="button" style="height: 38px; padding: 0 12px; border: none; border-radius: 8px; font-family: inherit; font-size: 13.5px; text-align: left; cursor: pointer; white-space: nowrap; background: transparent; color: #1F2937; font-weight: 400;">Influencer Search</button>
+              <button type="button" style="height: 38px; padding: 0 12px; border: none; border-radius: 8px; font-family: inherit; font-size: 13.5px; text-align: left; cursor: pointer; white-space: nowrap; background: transparent; color: #1F2937; font-weight: 400;">Most Used Creators</button>
+              <button type="button" style="height: 38px; padding: 0 12px; border: none; border-radius: 8px; font-family: inherit; font-size: 13.5px; text-align: left; cursor: pointer; white-space: nowrap; background: transparent; color: #1F2937; font-weight: 400;">Influencer Roster</button>
+              <button type="button" style="height: 38px; padding: 0 12px; border: none; border-radius: 8px; font-family: inherit; font-size: 13.5px; text-align: left; cursor: pointer; white-space: nowrap; background: transparent; color: #1F2937; font-weight: 400;">Affiliate Roster</button>
+              <button type="button" style="height: 38px; padding: 0 12px; border: none; border-radius: 8px; font-family: inherit; font-size: 13.5px; text-align: left; cursor: pointer; white-space: nowrap; background: transparent; color: #1F2937; font-weight: 400;">Plan Validation</button>
+            </div>
+          </div>
+          <div class="cim-nav-group" style="position: relative;">
+            <button type="button" style="height: 64px; padding: 0 14px; border: none; background: transparent; color: #FFFFFF; font-family: inherit; font-size: 14px; cursor: pointer; display: flex; align-items: center; gap: 7px; white-space: nowrap; font-weight: 500;">Ready To Deploy<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.7;"><path d="m6.5 9.5 5.5 5.5 5.5-5.5"></path></svg></button>
+            <div class="cim-nav-menu" style="position: absolute; left: 0; top: 64px; min-width: 236px; background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 12px; box-shadow: 0 16px 32px -10px rgba(17, 24, 39, 0.22); padding: 6px; flex-direction: column; gap: 2px;">
+              <button type="button" style="height: 38px; padding: 0 12px; border: none; border-radius: 8px; font-family: inherit; font-size: 13.5px; text-align: left; cursor: pointer; white-space: nowrap; background: transparent; color: #1F2937; font-weight: 400;">Micro Nano Activation</button>
+              <button type="button" style="height: 38px; padding: 0 12px; border: none; border-radius: 8px; font-family: inherit; font-size: 13.5px; text-align: left; cursor: pointer; white-space: nowrap; background: transparent; color: #1F2937; font-weight: 400;">Glow Up Academy</button>
+            </div>
+          </div>
+          <div class="cim-nav-group" style="position: relative;">
+            <button type="button" style="height: 64px; padding: 0 14px; border: none; background: transparent; color: #FFFFFF; font-family: inherit; font-size: 14px; cursor: pointer; display: flex; align-items: center; gap: 7px; white-space: nowrap; font-weight: 500;">Execution<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.7;"><path d="m6.5 9.5 5.5 5.5 5.5-5.5"></path></svg></button>
+            <div class="cim-nav-menu" style="position: absolute; left: 0; top: 64px; min-width: 236px; background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 12px; box-shadow: 0 16px 32px -10px rgba(17, 24, 39, 0.22); padding: 6px; flex-direction: column; gap: 2px;">
+              <button type="button" style="height: 38px; padding: 0 12px; border: none; border-radius: 8px; font-family: inherit; font-size: 13.5px; text-align: left; cursor: pointer; white-space: nowrap; background: transparent; color: #1F2937; font-weight: 400;">Video Analysis</button>
+              <button type="button" style="height: 38px; padding: 0 12px; border: none; border-radius: 8px; font-family: inherit; font-size: 13.5px; text-align: left; cursor: pointer; white-space: nowrap; background: transparent; color: #1F2937; font-weight: 400;">Live Reporting</button>
+              <button type="button" style="height: 38px; padding: 0 12px; border: none; border-radius: 8px; font-family: inherit; font-size: 13.5px; text-align: left; cursor: pointer; white-space: nowrap; background: transparent; color: #1F2937; font-weight: 400;">Reporting Overview</button>
+              <button type="button" style="height: 38px; padding: 0 12px; border: none; border-radius: 8px; font-family: inherit; font-size: 13.5px; text-align: left; cursor: pointer; white-space: nowrap; background: transparent; color: #1F2937; font-weight: 400;">My Plans</button>
+            </div>
+          </div>
+      </div>
+    </div>
+    <div style="display: flex; align-items: center; gap: 16px; flex-shrink: 0;">
+      <button type="button" style="height: 34px; padding: 0 10px; border: none; border-radius: 8px; background: transparent; color: #FFFFFF; font-family: inherit; font-size: 13.5px; cursor: pointer; display: flex; align-items: center; gap: 7px; white-space: nowrap;">Self<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.7;"><path d="m6.5 9.5 5.5 5.5 5.5-5.5"></path></svg></button>
+      <button type="button" aria-label="Notifications" style="width: 34px; height: 34px; border: none; border-radius: 8px; background: transparent; color: #FFFFFF; display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0;">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M18 9a6 6 0 1 0-12 0c0 5-2 6.5-2 6.5h16S18 14 18 9Z"></path><path d="M13.7 19.5a2 2 0 0 1-3.4 0"></path></svg>
+      </button>
+      <button type="button" aria-label="Account" style="width: 34px; height: 34px; border: none; border-radius: 17px; background: #FFFFFF; color: #15247F; display: flex; align-items: center; justify-content: center; font-family: inherit; font-size: 14px; font-weight: 700; cursor: pointer; padding: 0;">A</button>
+    </div>
+  </div>
+
+  <div style="flex-grow: 1; min-width: 0; display: flex; flex-direction: column;">
+
+    <div style="background: #FFFFFF; border-bottom: 1px solid #E5E7EB; padding: 18px 40px 0;">
+      <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 32px;">
+        <div style="display: flex; align-items: flex-start; gap: 12px;">
+          <button type="button" aria-label="Back to CIM list" style="width: 36px; height: 36px; margin-top: 2px; flex-shrink: 0; border: 1px solid #E5E7EB; border-radius: 9px; background: #FFFFFF; color: #4B5563; display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0;">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5.5"></path><path d="m11.5 6-6 6 6 6"></path></svg>
+          </button>
+          <div style="display: flex; flex-direction: column; gap: 5px;">
+            <h1 style="margin: 0; font-size: 20px; font-weight: 700; letter-spacing: -0.02em; color: #111827;">Adfluence Brand Baseline</h1>
+            <div style="display: flex; align-items: center; gap: 10px; font-size: 12.5px; color: #6B7280;">
+              <span>Single brand workspace</span>
+              <span style="width: 3px; height: 3px; border-radius: 2px; background: #C9CFDA;"></span>
+              <span>Last updated on 31 May</span>
+            </div>
+          </div>
+        </div>
+        <div style="display: flex; align-items: center; gap: 8px;">
+          <button type="button" aria-label="More actions" style="width: 38px; height: 38px; border: 1px solid #E5E7EB; border-radius: 9px; background: #FFFFFF; color: #4B5563; display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0;">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5.5" r="1.6"></circle><circle cx="12" cy="12" r="1.6"></circle><circle cx="12" cy="18.5" r="1.6"></circle></svg>
+          </button>
+        </div>
+      </div>
+      <div style="margin-top: 16px; display: flex; align-items: center; gap: 4px;">
+        <span style="height: 40px; padding: 0 12px; display: flex; align-items: center; font-size: 13.5px; font-weight: 600; color: #15247F; border-bottom: 2px solid #1F36C7;">Dashboard</span>
+        <span style="height: 40px; padding: 0 12px; display: flex; align-items: center; font-size: 13.5px; color: #6B7280; border-bottom: 2px solid transparent;">Influencers</span>
+        <span style="height: 40px; padding: 0 12px; display: flex; align-items: center; font-size: 13.5px; color: #6B7280; border-bottom: 2px solid transparent;">Content</span>
+      </div>
+    </div>
+
+    <div style="background: #FFFFFF; border-bottom: 1px solid #E5E7EB; padding: 12px 40px; display: flex; align-items: center; justify-content: space-between; gap: 24px;">
+      <div style="display: flex; align-items: center; gap: 10px;">
+        <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #6B7280;">Brands</span>
+        <span style="height: 34px; padding: 0 10px 0 5px; border: 1px solid #E5E7EB; border-radius: 9px; background: #FFFFFF; display: flex; align-items: center; gap: 7px; font-size: 12.5px; font-weight: 600; color: #1F2937;">
+          <span style="width: 24px; height: 24px; border-radius: 7px; background: #FFFFFF; border: 1.5px solid #1F36C7; display: flex; align-items: center; justify-content: center; font-size: 9.5px; font-weight: 700; color: #111827;">AD</span>
+          Adfluence</span>
+        <button type="button" style="height: 34px; padding: 0 12px; border: 1px dashed #C8CFF2; border-radius: 9px; background: #EFF1FC; color: #15247F; font-family: inherit; font-size: 12.5px; font-weight: 600; cursor: pointer; display: flex; align-items: center; gap: 6px;">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5.5v13"></path><path d="M5.5 12h13"></path></svg>
+          Add Brand</button>
+      </div>
+      <div style="display: flex; align-items: center; gap: 8px;">
+        <div style="display: flex; align-items: center; gap: 2px; padding: 3px; border: 1px solid #E5E7EB; border-radius: 9px; background: #F7F9FC;">
+          <span style="height: 30px; padding: 0 12px; border-radius: 7px; background: #FFFFFF; color: #15247F; font-size: 12.5px; font-weight: 600; display: flex; align-items: center; box-shadow: 0 1px 2px rgba(17, 24, 39, 0.10);">All</span>
+          <span style="height: 30px; padding: 0 12px; border-radius: 7px; color: #6B7280; font-size: 12.5px; font-weight: 600; display: flex; align-items: center;">Instagram</span>
+          <span style="height: 30px; padding: 0 12px; border-radius: 7px; color: #6B7280; font-size: 12.5px; font-weight: 600; display: flex; align-items: center;">YouTube</span>
+        </div>
+        <div style="height: 36px; padding: 0 12px; border: 1px solid #E5E7EB; border-radius: 9px; background: #FFFFFF; display: flex; align-items: center; gap: 8px; font-size: 13px; color: #1F2937;">
+          <span>Last 12 Months</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6.5 9.5 5.5 5.5 5.5-5.5"></path></svg>
+        </div>
+      </div>
+    </div>
+
+    <div style="padding: 28px 40px 48px; display: flex; flex-direction: column; gap: 28px;">
+
+      <div style="display: flex; flex-direction: column; gap: 14px;">
+        <div style="display: flex; flex-direction: column; gap: 4px;">
+          <h2 style="margin: 0; font-size: 17px; font-weight: 700; letter-spacing: -0.02em; color: #111827;">Brand Snapshot</h2>
+          <p style="margin: 0; font-size: 13px; color: #6B7280;">How Adfluence performed across all platforms in the last 12 months.</p>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px;">
+          <div style="background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 14px; padding: 18px; display: flex; flex-direction: column; gap: 10px;">
+            <span style="font-size: 12.5px; font-weight: 600; color: #4B5563;">Total Posts</span>
+            <div style="display: flex; align-items: flex-end; gap: 10px;"><span style="font-size: 26px; font-weight: 700; letter-spacing: -0.03em; color: #111827; line-height: 1;">8.4K</span><span style="height: 20px; padding: 0 7px; border-radius: 5px; background: #E8FAF7; color: #04756A; font-size: 11.5px; font-weight: 600; display: inline-flex; align-items: center;">+14.2%</span></div>
+            <span style="font-size: 11.5px; color: #9AA1AE;">vs previous 12 months</span>
+          </div>
+          <div style="background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 14px; padding: 18px; display: flex; flex-direction: column; gap: 10px;">
+            <span style="font-size: 12.5px; font-weight: 600; color: #4B5563;">Total Engagements</span>
+            <div style="display: flex; align-items: flex-end; gap: 10px;"><span style="font-size: 26px; font-weight: 700; letter-spacing: -0.03em; color: #111827; line-height: 1;">12.6M</span><span style="height: 20px; padding: 0 7px; border-radius: 5px; background: #E8FAF7; color: #04756A; font-size: 11.5px; font-weight: 600; display: inline-flex; align-items: center;">+9.8%</span></div>
+            <span style="font-size: 11.5px; color: #9AA1AE;">vs previous 12 months</span>
+          </div>
+          <div style="background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 14px; padding: 18px; display: flex; flex-direction: column; gap: 10px;">
+            <span style="font-size: 12.5px; font-weight: 600; color: #4B5563;">Engagement Rate</span>
+            <div style="display: flex; align-items: flex-end; gap: 10px;"><span style="font-size: 26px; font-weight: 700; letter-spacing: -0.03em; color: #111827; line-height: 1;">2.8%</span><span style="height: 20px; padding: 0 7px; border-radius: 5px; background: #FDECF1; color: #C02A52; font-size: 11.5px; font-weight: 600; display: inline-flex; align-items: center;">-0.3pt</span></div>
+            <span style="font-size: 11.5px; color: #9AA1AE;">vs previous 12 months</span>
+          </div>
+          <div style="background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 14px; padding: 18px; display: flex; flex-direction: column; gap: 10px;">
+            <span style="font-size: 12.5px; font-weight: 600; color: #4B5563;">Active Influencers</span>
+            <div style="display: flex; align-items: flex-end; gap: 10px;"><span style="font-size: 26px; font-weight: 700; letter-spacing: -0.03em; color: #111827; line-height: 1;">386</span><span style="height: 20px; padding: 0 7px; border-radius: 5px; background: #E8FAF7; color: #04756A; font-size: 11.5px; font-weight: 600; display: inline-flex; align-items: center;">+6.1%</span></div>
+            <span style="font-size: 11.5px; color: #9AA1AE;">vs previous 12 months</span>
+          </div>
+        </div>
+      </div>
+
+      <div style="display: flex; flex-direction: column; gap: 14px;">
+        <div style="display: flex; flex-direction: column; gap: 4px;">
+          <h2 style="margin: 0; font-size: 17px; font-weight: 700; letter-spacing: -0.02em; color: #111827;">Performance Over Time</h2>
+          <p style="margin: 0; font-size: 13px; color: #6B7280;">Monthly posting activity and platform contribution.</p>
+        </div>
+        <div style="background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 14px; padding: 20px;">
+          <svg width="100%" height="220" viewBox="0 0 1180 220" fill="none" role="img" aria-label="Monthly posts for Adfluence">
+            <line x1="48" x2="1164" y1="20" y2="20" stroke="#EEF1F6"></line>
+            <line x1="48" x2="1164" y1="65" y2="65" stroke="#EEF1F6"></line>
+            <line x1="48" x2="1164" y1="110" y2="110" stroke="#EEF1F6"></line>
+            <line x1="48" x2="1164" y1="155" y2="155" stroke="#EEF1F6"></line>
+            <line x1="48" x2="1164" y1="180" y2="180" stroke="#D6DBE5"></line>
+            <path d="M48 148 L149 140 L250 152 L351 126 L452 112 L553 120 L654 100 L755 84 L856 92 L957 66 L1058 52 L1164 78" style="fill: none; stroke: #1F36C7; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round;"></path>
+            <circle cx="1164" cy="78" r="3.6" style="fill: #FFFFFF; stroke: #1F36C7; stroke-width: 2;"></circle>
+            <text x="48" y="200" text-anchor="middle" style="font-size: 10.5px; fill: #9AA1AE;">Jun</text>
+            <text x="351" y="200" text-anchor="middle" style="font-size: 10.5px; fill: #9AA1AE;">Sep</text>
+            <text x="654" y="200" text-anchor="middle" style="font-size: 10.5px; fill: #9AA1AE;">Dec</text>
+            <text x="957" y="200" text-anchor="middle" style="font-size: 10.5px; fill: #9AA1AE;">Mar</text>
+            <text x="1164" y="200" text-anchor="middle" style="font-size: 10.5px; fill: #9AA1AE;">May</text>
+          </svg>
+          <div style="margin-top: 12px; padding-top: 14px; border-top: 1px solid #EEF1F6; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px;">
+            <div style="display: flex; flex-direction: column; gap: 6px;">
+              <div style="display: flex; justify-content: space-between;"><span style="font-size: 12.5px; font-weight: 600; color: #1F2937;">Instagram</span><span style="font-size: 12.5px; color: #4B5563;">72.3%</span></div>
+              <span style="height: 6px; border-radius: 3px; background: #EEF1F6; overflow: hidden; display: block;"><span style="display: block; height: 100%; width: 72.3%; background: #1F36C7;"></span></span>
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 6px;">
+              <div style="display: flex; justify-content: space-between;"><span style="font-size: 12.5px; font-weight: 600; color: #1F2937;">YouTube</span><span style="font-size: 12.5px; color: #4B5563;">27.7%</span></div>
+              <span style="height: 6px; border-radius: 3px; background: #EEF1F6; overflow: hidden; display: block;"><span style="display: block; height: 100%; width: 27.7%; background: #1F36C7;"></span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; align-items: start;">
+        <div style="display: flex; flex-direction: column; gap: 14px;">
+          <div style="display: flex; flex-direction: column; gap: 4px;">
+            <h2 style="margin: 0; font-size: 16px; font-weight: 700; letter-spacing: -0.02em; color: #111827;">Influencer Landscape</h2>
+            <p style="margin: 0; font-size: 12.5px; color: #6B7280;">Tier mix behind your activity.</p>
+          </div>
+          <div style="background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 14px; padding: 18px 20px; display: flex; flex-direction: column; gap: 14px;">
+            <div style="display: flex; align-items: center; gap: 10px;">
+              <span style="width: 92px; font-size: 12.5px; color: #1F2937;">Adfluence</span>
+              <span style="flex-grow: 1; height: 18px; border-radius: 5px; overflow: hidden; display: flex; gap: 1px;">
+                <span style="height: 100%; width: 38%; background: #5788F1;"></span>
+                <span style="height: 100%; width: 40%; background: #543FBE;"></span>
+                <span style="height: 100%; width: 15%; background: #79CE44;"></span>
+                <span style="height: 100%; width: 7%; background: #F09F01;"></span>
+              </span>
+              <span style="width: 40px; text-align: right; font-size: 12.5px; font-weight: 600; color: #111827;">386</span>
+            </div>
+            <div style="display: flex; gap: 14px; flex-wrap: wrap; padding-top: 12px; border-top: 1px solid #EEF1F6;">
+              <span style="display: flex; align-items: center; gap: 6px; font-size: 11.5px; color: #4B5563;"><span style="width: 10px; height: 10px; border-radius: 3px; background: #5788F1;"></span>Nano</span>
+              <span style="display: flex; align-items: center; gap: 6px; font-size: 11.5px; color: #4B5563;"><span style="width: 10px; height: 10px; border-radius: 3px; background: #543FBE;"></span>Micro</span>
+              <span style="display: flex; align-items: center; gap: 6px; font-size: 11.5px; color: #4B5563;"><span style="width: 10px; height: 10px; border-radius: 3px; background: #79CE44;"></span>Macro</span>
+              <span style="display: flex; align-items: center; gap: 6px; font-size: 11.5px; color: #4B5563;"><span style="width: 10px; height: 10px; border-radius: 3px; background: #F09F01;"></span>Mega</span>
+            </div>
+          </div>
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 14px;">
+          <div style="display: flex; flex-direction: column; gap: 4px;">
+            <h2 style="margin: 0; font-size: 16px; font-weight: 700; letter-spacing: -0.02em; color: #111827;">Content Format Mix</h2>
+            <p style="margin: 0; font-size: 12.5px; color: #6B7280;">How your posts split by format.</p>
+          </div>
+          <div style="background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 14px; padding: 18px 20px; display: flex; flex-direction: column; gap: 14px;">
+            <span style="height: 18px; border-radius: 5px; overflow: hidden; display: flex; gap: 1px;">
+              <span style="height: 100%; width: 61%; background: #543FBE; color: #FFFFFF; font-size: 10.5px; font-weight: 700; display: flex; align-items: center; justify-content: center;">61.0%</span>
+              <span style="height: 100%; width: 15%; background: #5788F1; color: #0B2340; font-size: 10.5px; font-weight: 700; display: flex; align-items: center; justify-content: center;">15.0%</span>
+              <span style="height: 100%; width: 17%; background: #79CE44; color: #14380A; font-size: 10.5px; font-weight: 700; display: flex; align-items: center; justify-content: center;">17.0%</span>
+              <span style="height: 100%; width: 7%; background: #F09F01;"></span>
+            </span>
+            <div style="display: flex; gap: 14px; flex-wrap: wrap; padding-top: 12px; border-top: 1px solid #EEF1F6;">
+              <span style="display: flex; align-items: center; gap: 6px; font-size: 11.5px; color: #4B5563;"><span style="width: 10px; height: 10px; border-radius: 3px; background: #543FBE;"></span>Reels/Shorts</span>
+              <span style="display: flex; align-items: center; gap: 6px; font-size: 11.5px; color: #4B5563;"><span style="width: 10px; height: 10px; border-radius: 3px; background: #5788F1;"></span>Static Post</span>
+              <span style="display: flex; align-items: center; gap: 6px; font-size: 11.5px; color: #4B5563;"><span style="width: 10px; height: 10px; border-radius: 3px; background: #79CE44;"></span>Carousel</span>
+              <span style="display: flex; align-items: center; gap: 6px; font-size: 11.5px; color: #4B5563;"><span style="width: 10px; height: 10px; border-radius: 3px; background: #F09F01;"></span>Videos</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div style="display: flex; flex-direction: column; gap: 14px;">
+        <div style="display: flex; flex-direction: column; gap: 4px;">
+          <h2 style="margin: 0; font-size: 17px; font-weight: 700; letter-spacing: -0.02em; color: #111827;">Competitive Comparison</h2>
+          <p style="margin: 0; font-size: 13px; color: #6B7280;">Sections that need a second brand.</p>
+        </div>
+        <div style="background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 14px; padding: 36px 40px; display: flex; align-items: center; gap: 40px;">
+          <svg width="220" height="130" viewBox="0 0 220 130" fill="none" role="img" aria-label="One brand node with empty comparison slots">
+            <circle cx="52" cy="65" r="26" fill="#FFFFFF" stroke="#1F36C7" stroke-width="1.6"></circle>
+            <circle cx="52" cy="65" r="16" fill="#EFF1FC"></circle>
+            <circle cx="52" cy="65" r="6" fill="#1F36C7"></circle>
+            <path d="M78 65h34" stroke="#D9DEE9" stroke-width="1.2" stroke-dasharray="3 4"></path>
+            <circle cx="134" cy="65" r="17" fill="#FFFFFF" stroke="#D6DBE5" stroke-width="1.2" stroke-dasharray="3 4"></circle>
+            <path d="M151 65h20" stroke="#E5E9F1" stroke-width="1.2" stroke-dasharray="3 4"></path>
+            <circle cx="190" cy="65" r="13" fill="#FFFFFF" stroke="#E5E9F1" stroke-width="1.2" stroke-dasharray="3 4"></circle>
+          </svg>
+          <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 10px;">
+            <h3 style="margin: 0; font-size: 17px; font-weight: 700; letter-spacing: -0.02em; color: #111827;">Add another brand to unlock competitive comparison</h3>
+            <p style="margin: 0; max-width: 560px; font-size: 13.5px; line-height: 1.6; color: #4B5563;">Brand comparison, competitive share, platform matrix and competitive position all need at least two brands. Everything above keeps working on its own.</p>
+            <button type="button" style="margin-top: 6px; height: 42px; padding: 0 18px; border: none; border-radius: 10px; background: #1F36C7; color: #FFFFFF; font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer; display: flex; align-items: center; gap: 8px; box-shadow: 0 1px 2px rgba(17, 24, 39, 0.12);">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5.5v13"></path><path d="M5.5 12h13"></path></svg>
+              Add Brand</button>
+            <div style="margin-top: 8px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
+              <span style="height: 24px; padding: 0 9px; border: 1px solid #E5E7EB; border-radius: 6px; background: #F7F9FC; display: flex; align-items: center; font-size: 11.5px; color: #6B7280;">Brand Comparison</span>
+              <span style="height: 24px; padding: 0 9px; border: 1px solid #E5E7EB; border-radius: 6px; background: #F7F9FC; display: flex; align-items: center; font-size: 11.5px; color: #6B7280;">Competitive Share</span>
+              <span style="height: 24px; padding: 0 9px; border: 1px solid #E5E7EB; border-radius: 6px; background: #F7F9FC; display: flex; align-items: center; font-size: 11.5px; color: #6B7280;">Platform Matrix</span>
+              <span style="height: 24px; padding: 0 9px; border: 1px solid #E5E7EB; border-radius: 6px; background: #F7F9FC; display: flex; align-items: center; font-size: 11.5px; color: #6B7280;">Competitive Position</span>
+              <span style="height: 24px; padding: 0 9px; border: 1px solid #E5E7EB; border-radius: 6px; background: #F7F9FC; display: flex; align-items: center; font-size: 11.5px; color: #6B7280;">Influencer Overlap</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1720}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

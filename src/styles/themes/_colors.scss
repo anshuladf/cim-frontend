@@ -1,0 +1,159 @@
+@use "sass:map";
+
+// Colour tokens. Two layers:
+//   $palette  — raw named colours (never referenced directly by components)
+//   $colors   — semantic roles that components use via color("role")
+//
+// Primary UI colour is the product blue (#1F36C7). The Adfluence brand marks
+// (violet, teal, coral) are kept as brand tokens for marketing surfaces and
+// future modules.
+//
+// One-off, data-driven colours (per-brand chart colours, creator tier colours,
+// etc.) live with the data that defines them, not here.
+
+$palette: (
+  // Blues
+  "blue-950": #15247f,
+  "blue-800": #1a2da8,
+  "blue-700": #1f36c7,
+  "blue-300": #c8cff2,
+  "blue-250": #cfd6f4,
+  "blue-200": #dce3fa,
+  "blue-150": #e5e9fa,
+  "blue-100": #eceefb,
+  "blue-75": #eff1fc,
+  "blue-50": #f5f7ff,
+  "blue-25": #fafbff,
+  "blue-15": #f8f9fe,
+  // Neutrals
+  "gray-900": #111827,
+  "gray-800": #1f2937,
+  "gray-700": #374151,
+  "gray-600": #4b5563,
+  "gray-500": #6b7280,
+  "gray-400": #9aa1ae,
+  "gray-300": #c9cfda,
+  "gray-250": #d6dbe5,
+  "gray-200": #e5e7eb,
+  "gray-150": #eef0f5,
+  "gray-100": #eef1f6,
+  "gray-50": #f7f9fc,
+  "white": #ffffff,
+  // Status
+  "red-700": #c02a52,
+  "red-600": #d6335a,
+  "red-200": #f1c6d2,
+  "teal-800": #04756a,
+  "teal-500": #00b8a9,
+  "teal-200": #cbefe9,
+  "teal-50": #e8faf7,
+  // Insight / highlight blues
+  "blue-60": #f1f4fe,
+  "blue-55": #f3f5ff,
+  "blue-210": #d5dcf7,
+  "blue-215": #d5dbf7,
+  "blue-310": #c8d1f4,
+  // Surfaces
+  "gray-60": #f7f8fb,
+  "gray-55": #f4f6fa,
+  "gray-120": #eef1f7,
+  "gray-180": #e6e9f2,
+  "gray-320": #cbd2de,
+  // Positive / negative / warning
+  "green-800": #0b6b3a,
+  "green-700": #13804a,
+  "green-200": #a8ddbf,
+  "green-75": #e3f6ec,
+  "green-50": #e8f7ef,
+  "orange-800": #a4361b,
+  "orange-50": #fdebe4,
+  "amber-800": #8a5a00,
+  "amber-200": #f0d48a,
+  "amber-60": #fff6da,
+  "amber-50": #fff3dc,
+  "sky-500": #1d9bf0,
+  // Adfluence brand marks
+  "violet-500": #7438ff,
+  "aqua-400": #00ecd4,
+  "coral-400": #ff5e7d,
+);
+
+$colors: (
+  // Brand
+  "primary": map.get($palette, "blue-700"),
+  "primary-strong": map.get($palette, "blue-800"),
+  "primary-deep": map.get($palette, "blue-950"),
+  "primary-border": map.get($palette, "blue-300"),
+  "primary-border-soft": map.get($palette, "blue-250"),
+  "primary-soft": map.get($palette, "blue-100"),
+  "primary-subtle": map.get($palette, "blue-75"),
+  "primary-faint": map.get($palette, "blue-50"),
+  "primary-wash": map.get($palette, "blue-15"),
+  "primary-divider": map.get($palette, "blue-150"),
+  "brand-violet": map.get($palette, "violet-500"),
+  "brand-teal": map.get($palette, "aqua-400"),
+  "brand-coral": map.get($palette, "coral-400"),
+
+  // Text
+  "text-strong": map.get($palette, "gray-900"),
+  "text": map.get($palette, "gray-800"),
+  "text-body": map.get($palette, "gray-700"),
+  "text-secondary": map.get($palette, "gray-600"),
+  "text-muted": map.get($palette, "gray-500"),
+  "text-placeholder": map.get($palette, "gray-400"),
+  "text-inverse": map.get($palette, "white"),
+
+  // Surfaces
+  "bg-page": map.get($palette, "blue-25"),
+  "surface": map.get($palette, "white"),
+  "surface-sunken": map.get($palette, "gray-50"),
+  "surface-disabled": map.get($palette, "gray-150"),
+  "surface-hover": map.get($palette, "blue-50"),
+  "overlay": rgba(17, 24, 39, 0.45),
+  "on-primary-hover": rgba(255, 255, 255, 0.14),
+
+  // Borders
+  "border": map.get($palette, "gray-200"),
+  "border-subtle": map.get($palette, "gray-100"),
+  "border-dashed": map.get($palette, "gray-250"),
+  "border-control": map.get($palette, "gray-300"),
+
+  // Insight panels and highlighted rows
+  "insight-bg": map.get($palette, "blue-60"),
+  "insight-border": map.get($palette, "blue-200"),
+  "insight-accent-border": map.get($palette, "blue-310"),
+  "insight-icon-border": map.get($palette, "blue-210"),
+  "highlight-bg": map.get($palette, "blue-55"),
+  "highlight-border": map.get($palette, "blue-215"),
+
+  // Data display
+  "surface-muted": map.get($palette, "gray-60"),
+  "divider-faint": map.get($palette, "gray-55"),
+  "track": map.get($palette, "gray-180"),
+  "ring-track": map.get($palette, "gray-120"),
+  "axis": map.get($palette, "gray-320"),
+  "positive-text": map.get($palette, "green-800"),
+  "positive": map.get($palette, "green-700"),
+  "positive-border": map.get($palette, "green-200"),
+  "positive-bg": map.get($palette, "green-75"),
+  "positive-soft-bg": map.get($palette, "green-50"),
+  "negative-text": map.get($palette, "orange-800"),
+  "negative-bg": map.get($palette, "orange-50"),
+  "warning-text": map.get($palette, "amber-800"),
+  "warning-border": map.get($palette, "amber-200"),
+  "warning-soft-bg": map.get($palette, "amber-60"),
+  "warning-bg": map.get($palette, "amber-50"),
+  "verified": map.get($palette, "sky-500"),
+
+  // Feedback
+  "danger": map.get($palette, "red-600"),
+  "danger-text": map.get($palette, "red-700"),
+  "danger-border-soft": map.get($palette, "red-200"),
+  "success-text": map.get($palette, "teal-800"),
+  "success": map.get($palette, "teal-500"),
+  "success-border": map.get($palette, "teal-200"),
+  "success-bg": map.get($palette, "teal-50"),
+);
+
+// Default categorical palette assigned to brands in a new CIM (chart series 1–5).
+$chart-palette: (#5788f1, #543fbe, #79ce44, #f09f01, #e0528b);

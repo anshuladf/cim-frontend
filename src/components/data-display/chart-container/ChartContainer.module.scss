@@ -1,0 +1,14 @@
+@use "abstracts" as *;
+
+// The chart surface. Overlays (axis titles, callouts) can be positioned inside
+// it absolutely, in the same pixel space the chart's grid uses.
+.container {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.canvas {
+  position: absolute;
+  inset: 0;
+}
+
